@@ -1,0 +1,23 @@
+University Ticket System projesinin amacı, kurum içi Bilgi İşlem süreçlerini dijital ortama taşıyarak arıza, talep ve teknik destek işlemlerinin merkezi, izlenebilir ve raporlanabilir bir sistem üzerinden yönetilmesini sağlamaktır.
+
+Bu sistem ile son kullanıcılar yaşadıkları donanım, yazılım ve ağ problemlerini kayıt altına alabilecek; Bilgi İşlem personeli ise bu talepleri öncelik, durum ve kategori bazlı olarak yönetebilecektir. Böylece sözlü veya dağınık iletişim kaynaklı iş kayıpları, takip problemleri ve kayıt eksiklikleri ortadan kaldırılacaktır.
+
+Proje kapsamında geliştirilen yapı;
+
+- Ticket oluşturma ve güncelleme
+
+- Durum takibi ve geçmiş (status history) kaydı
+
+- Yorum sistemi (kullanıcı ve IT iç notları)
+
+- SLA mantığı ile ilk yanıt ve çözüm sürelerinin ölçülmesi
+
+- Dosya ekleme (ekran görüntüsü, hata çıktısı vb.)
+
+- Zimmet/varlık takibi ile entegre çalışabilme
+
+gibi kurumsal helpdesk standartlarını karşılamayı hedeflemektedir.
+
+Teknik olarak proje, ASP.NET Core ve Entity Framework Core kullanılarak geliştirilmiş olup RESTful API mimarisi üzerine kuruludur. Sistem, ilerleyen aşamalarda Active Directory entegrasyonu, rol bazlı yetkilendirme ve raporlama modülleri ile genişletilebilir şekilde tasarlanmıştır.
+
+Bu proje, gerçek bir kurum senaryosu üzerinden geliştirilmiş olup Bilgi İşlem operasyonlarının daha sistematik, denetlenebilir ve sürdürülebilir hale getirilmesini amaçlamaktadır.

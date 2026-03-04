@@ -1,0 +1,31 @@
+@EU.Support.Api_HostAddress = http://localhost:5233
+
+GET {{EU.Support.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# Test Ticket Creation
+POST {{EU.Support.Api_HostAddress}}/api/tickets
+Content-Type: application/json
+X-User: testuser@domain.com
+X-Role: Akademisyen
+
+{
+  "subject": "Test Ticket - Database Save Check",
+  "category": "General",
+  "priority": "Normal",
+  "location": "Test Room 101",
+  "relatedSerialNo": "TEST123",
+  "message": "This is a test ticket to verify database saving functionality."
+}
+
+###
+
+# Get My Tickets
+GET {{EU.Support.Api_HostAddress}}/api/tickets/my
+Accept: application/json
+X-User: testuser@domain.com
+X-Role: Akademisyen
+
+###

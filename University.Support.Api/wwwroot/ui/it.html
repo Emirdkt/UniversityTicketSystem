@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IT Paneli | Üniversite Ticket Sistemi</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <link rel="stylesheet" href="/ui/assets/app.css" />
+  <script src="/ui/assets/icons.js"></script>
+  <script src="/ui/assets/app.js"></script>
+  <script>
+    // ✅ CRITICAL: IT role guard (Admin can also access)
+    if(!EU.guard(["Admin", "IT"])) {
+      // guard() will redirect to unauthorized.html
+    }
+  </script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <!-- Sidebar will be generated dynamically -->
+    </aside>
+
+    <main class="content">
+      <div class="topbar">
+        <div class="hgroup">
+          <div class="h1">IT Personeli Paneli</div>
+          <div class="h2">Ticket havuzu, envanter ve zimmet yönetimi</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <div class="user-context">
+            <div class="user-avatar" id="userAvatar"></div>
+            <div class="user-info">
+              <div class="user-name" id="userName"></div>
+              <div class="user-role" id="userRole"></div>
+            </div>
+          </div>
+          <button class="theme-toggle" onclick="EU.toggleTheme()" title="Tema Değiştir">
+            <span id="themeIcon"></span>
+          </button>
+          <button class="btn" onclick="EU.logout()">Çıkış</button>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active" onclick="switchTab('dashboard')">Dashboard</button>
+        <button class="tab" onclick="switchTab('tickets')">Ticket Havuzu</button>
+        <button class="tab" onclick="switchTab('envanter')">Envanter</button>
+        <button class="tab" onclick="switchTab('zimmet')">Zimmet</button>
+        <button class="tab" onclick="switchTab('reports')">Raporlar</button>
+      </div>
+
+      <!-- Dashboard Tab -->
+      <div id="tab_dashboard" class="tab-content active">
+        <div class="card">
+          <h2>IT Dashboard</h2>
+          <p class="meta">Ticket ve envanter istatistikleri</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px">
+            <div class="stat-card">
+              <div class="stat-icon" id="icon_tickets"></div>
+              <div class="stat-value" id="stat_totalTickets">-</div>
+              <div class="stat-label">Toplam Ticket</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" id="icon_open"></div>
+              <div class="stat-value" id="stat_openTickets">-</div>
+              <div class="stat-label">Açık Ticket</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" id="icon_assets"></div>
+              <div class="stat-value" id="stat_totalAssets">-</div>
+              <div class="stat-label">Toplam Varlık</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" id="icon_assignments"></div>
+              <div class="stat-value" id="stat_activeAssignments">-</div>
+              <div class="stat-label">Aktif Zimmet</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tickets Tab -->
+      <div id="tab_tickets" class="tab-content">
+        <div class="card">
+          <h2>Ticket Havuzu</h2>
+          <p class="meta">Tüm ticketları görüntüle, ata ve yönet</p>
+
+          <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+            <input type="text" class="inp" placeholder="Ticket ara..." id="searchTickets" style="flex:1;min-width:200px" />
+            <select class="inp" id="filterStatus">
+              <option value="">Tüm Durumlar</option>
+              <option value="Open">Açık</option>
+              <option value="InProgress">İşlemde</option>
+              <option value="Closed">Kapalı</option>
+            </select>
+            <button class="btn" onclick="showCreateTicketModal()">Yeni Ticket Oluştur</button>
+          </div>
+
+          <div id="ticketsList" style="margin-top:16px">
+            <p class="meta">Yükleniyor...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Envanter Tab -->
+      <div id="tab_envanter" class="tab-content">
+        <div class="card">
+          <h2>Envanter Yönetimi</h2>
+          <p class="meta">Varlıkları görüntüle, ekle ve düzenle</p>
+
+          <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+            <input type="text" class="inp" placeholder="Varlık ara..." id="searchAssets" style="flex:1;min-width:200px" />
+            <select class="inp" id="filterAssetStatus">
+              <option value="">Tüm Durumlar</option>
+              <option value="Boşta">Boşta</option>
+              <option value="Zimmetli">Zimmetli</option>
+              <option value="Serviste">Serviste</option>
+            </select>
+            <button class="btn" onclick="showAddAssetModal()">Yeni Varlık Ekle</button>
+          </div>
+
+          <div id="assetsList" style="margin-top:16px">
+            <p class="meta">Yükleniyor...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zimmet Tab -->
+      <div id="tab_zimmet" class="tab-content">
+        <div class="card">
+          <h2>Zimmet Yönetimi</h2>
+          <p class="meta">Varlık zimmetlerini yönet</p>
+
+          <div style="margin-top:16px">
+            <button class="btn" onclick="showAssignAssetModal()">Zimmet Ver</button>
+          </div>
+
+          <h3 style="margin-top:24px">Aktif Zimmetler</h3>
+          <div id="assignmentsList" style="margin-top:12px">
+            <p class="meta">Yükleniyor...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reports Tab -->
+      <div id="tab_reports" class="tab-content">
+        <div class="card">
+          <h2>Raporlar</h2>
+          <p class="meta">Ticket ve envanter raporları</p>
+
+          <div style="display:grid;gap:10px;margin-top:16px">
+            <button class="btn" onclick="exportTicketsCSV()">Ticket Raporu (CSV)</button>
+            <button class="btn" onclick="exportAssetsCSV()">Envanter Raporu (CSV)</button>
+            <button class="btn" onclick="exportAssignmentsCSV()">Zimmet Raporu (CSV)</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Ticket Detail Modal -->
+  <div id="ticketModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="ticketModalTitle">Ticket Detayları</h3>
+        <button class="modal-close" onclick="closeTicketModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="ticketModalBody">
+        <!-- Ticket details will be loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Create Ticket Modal -->
+  <div id="createTicketModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Yeni Ticket Oluştur</h3>
+        <button class="modal-close" onclick="closeCreateTicketModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-grid-compact">
+          <div>
+            <label class="label">Kullanıcı UPN *</label>
+            <input type="text" class="inp" id="createTicketUpn" placeholder="kullanici@universite.edu.tr" />
+          </div>
+
+          <div>
+            <label class="label">Konu *</label>
+            <input type="text" class="inp" id="createTicketSubject" placeholder="Ticket konusu" />
+          </div>
+
+          <div>
+            <label class="label">Kategori</label>
+            <select class="inp" id="createTicketCategory">
+              <option value="General">Genel</option>
+              <option value="Hardware">Donanım</option>
+              <option value="Software">Yazılım</option>
+              <option value="Network">Ağ</option>
+              <option value="Access">Erişim</option>
+              <option value="Other">Diğer</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="label">Öncelik</label>
+            <select class="inp" id="createTicketPriority">
+              <option value="Normal">Normal</option>
+              <option value="Low">Düşük</option>
+              <option value="High">Yüksek</option>
+              <option value="Urgent">Acil</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="label">Lokasyon</label>
+            <input type="text" class="inp" id="createTicketLocation" placeholder="Bina/Oda numarası" />
+          </div>
+
+          <div>
+            <label class="label">İlgili Seri No</label>
+            <input type="text" class="inp" id="createTicketSerial" placeholder="Cihaz seri numarası" />
+          </div>
+
+          <div>
+            <label class="label">Açıklama</label>
+            <textarea class="inp" id="createTicketMessage" rows="3" placeholder="Sorun açıklaması"></textarea>
+          </div>
+
+          <div style="display:flex;gap:10px;">
+            <button class="btn" onclick="createTicketForUser()">Oluştur</button>
+            <button class="btn-secondary" onclick="closeCreateTicketModal()">İptal</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function(){
+  // ✅ Initialize UI
+  EU.initThemeIcon();
+  EU.initUserInfo();
+
+  // ✅ Render icons
+  if(window.UTS && window.UTS.icon) {
+    document.getElementById('icon_tickets').innerHTML = window.UTS.icon('tickets', 32);
+    document.getElementById('icon_open').innerHTML = window.UTS.icon('warning', 32);
+    document.getElementById('icon_assets').innerHTML = window.UTS.icon('assets', 32);
+    document.getElementById('icon_assignments').innerHTML = window.UTS.icon('assignments', 32);
+  }
+
+  // ✅ Generate dynamic sidebar
+  const role = EU.getRole();
+  EU.generateSidebar(role, 'it');
+
+  // Tab switching
+  window.switchTab = function(tabName) {
+    // Hide all tabs
+    document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+
+    // Show selected tab
+    document.getElementById('tab_' + tabName).classList.add('active');
+    event.target.classList.add('active');
+  };
+
+  // Handle hash navigation
+  function handleHash() {
+    const hash = window.location.hash.substring(1);
+    const validTabs = ['dashboard', 'tickets', 'envanter', 'zimmet', 'reports'];
+    if (hash && validTabs.includes(hash)) {
+      switchTab(hash);
+    }
+  }
+
+  window.addEventListener('hashchange', handleHash);
+  handleHash(); // Check on load
+
+  // ✅ Load dashboard data
+  async function loadDashboard() {
+    try {
+      const data = await EU.apiCall('/api/dashboard/staff', {}, {
+        loadingElement: '#stat_totalTickets',
+        errorContext: 'Dashboard istatistikleri'
+      });
+
+      document.getElementById('stat_totalTickets').textContent = data.totalTickets || 0;
+      document.getElementById('stat_openTickets').textContent = data.openTickets || 0;
+      document.getElementById('stat_totalAssets').textContent = data.totalAssets || 0;
+      document.getElementById('stat_activeAssignments').textContent = data.activeAssignments || 0;
+    } catch(e) {
+      console.error('Dashboard load error:', e);
+      // Error handling is already done by apiCall
+    }
+  }
+
+  // ✅ Load tickets with enhanced UI
+  async function loadTickets() {
+    try {
+      const tickets = await EU.apiCall('/api/tickets', {}, {
+        loadingElement: '#ticketsList',
+        errorContext: 'Ticketlar'
+      });
+
+      if(!tickets || tickets.length === 0) {
+        document.getElementById('ticketsList').innerHTML = '<p class="meta">Henüz ticket yok</p>';
+        return;
+      }
+
+      // Apply filters
+      let filteredTickets = tickets;
+      const searchTerm = document.getElementById('searchTickets').value.toLowerCase();
+      const statusFilter = document.getElementById('filterStatus').value;
+
+      if (searchTerm) {
+        filteredTickets = filteredTickets.filter(t =>
+          (t.subject || '').toLowerCase().includes(searchTerm) ||
+          (t.createdByUpn || '').toLowerCase().includes(searchTerm) ||
+          (t.ticketNo || '').toLowerCase().includes(searchTerm)
+        );
+      }
+
+      if (statusFilter) {
+        filteredTickets = filteredTickets.filter(t => t.status === statusFilter);
+      }
+
+      const html = filteredTickets.map(t => {
+        const statusClass = t.status === 'Open' ? 'status-open' : t.status === 'InProgress' ? 'status-progress' : 'status-closed';
+        return `
+          <div class="list-item" onclick="showTicketDetail(${t.id})" style="cursor:pointer;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+              <div>
+                <strong>#${t.id} - ${t.subject || 'Başlıksız'}</strong>
+                <div class="meta">Ticket No: ${t.ticketNo || '-'} | Oluşturan: ${t.createdByUpn || '-'} | ${new Date(t.createdAt).toLocaleDateString()}</div>
+              </div>
+              <span class="pill ${statusClass}">${t.status || '-'}</span>
+            </div>
+            <div class="meta">Kategori: ${t.category || '-'} | Öncelik: ${t.priority || '-'} | Atanan: ${t.assignedToUpn || 'Henüz atanmadı'}</div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('ticketsList').innerHTML = html;
+    } catch(e) {
+      console.error('Tickets load error:', e);
+      // Error handling is already done by apiCall
+    }
+  }
+
+  // ✅ Load assets
+  async function loadAssets() {
+    try {
+      const assets = await EU.apiCall('/api/assets', {}, {
+        loadingElement: '#assetsList',
+        errorContext: 'Varlıklar'
+      });
+
+      if(!assets || assets.length === 0) {
+        document.getElementById('assetsList').innerHTML = '<p class="meta">Henüz varlık yok</p>';
+        return;
+      }
+
+      const html = assets.map(a => `
+        <div class="list-item">
+          <strong>${a.assetTag || '-'} - ${a.productName || 'İsimsiz'}</strong>
+          <div class="meta">Seri No: ${a.serialNumber || '-'} | Durum: ${a.status || '-'} | Lokasyon: ${a.location || '-'}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('assetsList').innerHTML = html;
+    } catch(e) {
+      console.error('Assets load error:', e);
+      // Error handling is already done by apiCall
+    }
+  }
+
+  // ✅ Load assignments
+  async function loadAssignments() {
+    try {
+      const assignments = await EU.apiCall('/api/assignments', {}, {
+        loadingElement: '#assignmentsList',
+        errorContext: 'Zimmetler'
+      });
+
+      if(!assignments || assignments.length === 0) {
+        document.getElementById('assignmentsList').innerHTML = '<p class="meta">Henüz zimmet yok</p>';
+        return;
+      }
+
+      const html = assignments.map(a => `
+        <div class="list-item">
+          <strong>Varlık #${a.assetId} → ${a.assignedToUpn || 'Bilinmeyen'}</strong>
+          <div class="meta">Tarih: ${new Date(a.assignedAt).toLocaleDateString()} | Durum: ${a.status || '-'}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('assignmentsList').innerHTML = html;
+    } catch(e) {
+      console.error('Assignments load error:', e);
+      // Error handling is already done by apiCall
+    }
+  }
+
+  // Placeholder functions
+  window.showAddAssetModal = function() {
+    EU.toast('Varlık ekleme özelliği yakında eklenecek', 'info');
+  };
+
+  window.showAssignAssetModal = function() {
+    EU.toast('Zimmet verme özelliği yakında eklenecek', 'info');
+  };
+
+  window.exportTicketsCSV = function() {
+    EU.toast('CSV export özelliği yakında eklenecek', 'info');
+  };
+
+  window.exportAssetsCSV = function() {
+    EU.toast('CSV export özelliği yakında eklenecek', 'info');
+  };
+
+  window.exportAssignmentsCSV = function() {
+    EU.toast('CSV export özelliği yakında eklenecek', 'info');
+  };
+
+  // Initialize
+  loadDashboard();
+  loadTickets();
+  loadAssets();
+  loadAssignments();
+
+  // Add event listeners for search and filter
+  document.getElementById('searchTickets').addEventListener('input', loadTickets);
+  document.getElementById('filterStatus').addEventListener('change', loadTickets);
+
+  // Ticket modal functions
+  window.showTicketDetail = async function(ticketId) {
+    try {
+      const ticket = await EU.apiCall(`/api/tickets/${ticketId}`, {}, {
+        loadingElement: '#ticketModalBody',
+        errorContext: 'Ticket detayları'
+      });
+
+      document.getElementById('ticketModalTitle').textContent = `Ticket #${ticket.id} - ${ticket.subject || 'Başlıksız'}`;
+
+      const statusClass = ticket.status === 'Open' ? 'status-open' : ticket.status === 'InProgress' ? 'status-progress' : 'status-closed';
+
+      const html = `
+        <div class="ticket-detail">
+          <div class="ticket-header">
+            <div class="ticket-info">
+              <h4>${ticket.subject || 'Başlıksız'}</h4>
+              <div class="meta">Ticket No: ${ticket.ticketNo || '-'} | Oluşturulma: ${new Date(ticket.createdAt).toLocaleString()}</div>
+            </div>
+            <span class="pill ${statusClass}">${ticket.status || '-'}</span>
+          </div>
+
+          <div class="ticket-details-grid">
+            <div><strong>Kategori:</strong> ${ticket.category || '-'}</div>
+            <div><strong>Öncelik:</strong> ${ticket.priority || '-'}</div>
+            <div><strong>Lokasyon:</strong> ${ticket.location || '-'}</div>
+            <div><strong>Seri No:</strong> ${ticket.relatedSerialNo || '-'}</div>
+            <div><strong>Oluşturan:</strong> ${ticket.createdByUpn || '-'}</div>
+            <div><strong>Atanan:</strong> ${ticket.assignedToUpn || 'Henüz atanmadı'}</div>
+          </div>
+
+          <div class="ticket-description">
+            <h4>Açıklama</h4>
+            <p>${ticket.messages && ticket.messages.length > 0 && ticket.messages[0].body ? ticket.messages[0].body : 'Açıklama yok'}</p>
+          </div>
+
+          <div class="ticket-actions">
+            <h4>İşlemler</h4>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn" onclick="assignTicket(${ticket.id})">Ticket Ata</button>
+              <button class="btn" onclick="closeTicket(${ticket.id})">Ticket Kapat</button>
+              <button class="btn-secondary" onclick="addMessage(${ticket.id})">Mesaj Ekle</button>
+            </div>
+          </div>
+
+          <div class="ticket-messages">
+            <h4>Mesaj Geçmişi</h4>
+            <div id="messagesList">
+              ${ticket.messages && ticket.messages.length > 0 ? ticket.messages.map(m => `
+                <div class="message-item ${m.isInternal ? 'internal' : 'external'}">
+                  <div class="message-header">
+                    <strong>${m.authorUpn || 'Bilinmeyen'}</strong>
+                    <span class="meta">${new Date(m.createdAt).toLocaleString()}</span>
+                    ${m.isInternal ? '<span class="pill internal-pill">İç</span>' : '<span class="pill external-pill">Dış</span>'}
+                  </div>
+                  <div class="message-body">${m.body}</div>
+                </div>
+              `).join('') : '<p class="meta">Henüz mesaj yok</p>'}
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('ticketModalBody').innerHTML = html;
+      document.getElementById('ticketModal').style.display = 'block';
+    } catch(e) {
+      console.error('Ticket detail error:', e);
+    }
+  };
+
+  window.closeTicketModal = function() {
+    document.getElementById('ticketModal').style.display = 'none';
+  };
+
+  window.showCreateTicketModal = function() {
+    document.getElementById('createTicketModal').style.display = 'block';
+  };
+
+  window.closeCreateTicketModal = function() {
+    document.getElementById('createTicketModal').style.display = 'none';
+  };
+
+  window.createTicketForUser = async function() {
+    const upn = document.getElementById('createTicketUpn').value.trim();
+    const subject = document.getElementById('createTicketSubject').value.trim();
+    const category = document.getElementById('createTicketCategory').value;
+    const priority = document.getElementById('createTicketPriority').value;
+    const location = document.getElementById('createTicketLocation').value.trim();
+    const serial = document.getElementById('createTicketSerial').value.trim();
+    const message = document.getElementById('createTicketMessage').value.trim();
+
+    if(!upn || !subject) {
+      EU.toast('UPN ve konu zorunludur', 'warn');
+      return;
+    }
+
+    try {
+      const res = await EU.api('/api/tickets/for-user', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          createdByUpn: upn,
+          subject,
+          category,
+          priority,
+          location,
+          relatedSerialNo: serial,
+          message
+        })
+      });
+
+      if(!res.ok) {
+        EU.toast('Ticket oluşturulamadı', 'error');
+        return;
+      }
+
+      EU.toast('Ticket başarıyla oluşturuldu', 'ok');
+
+      // Clear form
+      document.getElementById('createTicketUpn').value = '';
+      document.getElementById('createTicketSubject').value = '';
+      document.getElementById('createTicketCategory').value = 'General';
+      document.getElementById('createTicketPriority').value = 'Normal';
+      document.getElementById('createTicketLocation').value = '';
+      document.getElementById('createTicketSerial').value = '';
+      document.getElementById('createTicketMessage').value = '';
+
+      closeCreateTicketModal();
+      loadTickets();
+      loadDashboard();
+    } catch(e) {
+      console.error('Create ticket error:', e);
+      EU.toast('Ticket oluşturulurken hata oluştu', 'error');
+    }
+  };
+
+  window.assignTicket = async function(ticketId) {
+    const assignee = prompt('Atanacak kişinin UPN\'sini girin:');
+    if(!assignee) return;
+
+    try {
+      const res = await EU.api('/api/tickets/assign', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ticketId,
+          assignedToUpn: assignee.trim()
+        })
+      });
+
+      if(!res.ok) {
+        EU.toast('Ticket atanamadı', 'error');
+        return;
+      }
+
+      EU.toast('Ticket başarıyla atandı', 'ok');
+      closeTicketModal();
+      loadTickets();
+      loadDashboard();
+    } catch(e) {
+      console.error('Assign ticket error:', e);
+      EU.toast('Ticket atanırken hata oluştu', 'error');
+    }
+  };
+
+  window.closeTicket = async function(ticketId) {
+    const note = prompt('Kapatma notu (opsiyonel):');
+
+    try {
+      const res = await EU.api('/api/tickets/close', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ticketId,
+          note: note ? note.trim() : null
+        })
+      });
+
+      if(!res.ok) {
+        EU.toast('Ticket kapatılamadı', 'error');
+        return;
+      }
+
+      EU.toast('Ticket başarıyla kapatıldı', 'ok');
+      closeTicketModal();
+      loadTickets();
+      loadDashboard();
+    } catch(e) {
+      console.error('Close ticket error:', e);
+      EU.toast('Ticket kapatılırken hata oluştu', 'error');
+    }
+  };
+
+  window.addMessage = async function(ticketId) {
+    const message = prompt('Mesajınızı girin:');
+    if(!message) return;
+
+    try {
+      const res = await EU.api(`/api/tickets/${ticketId}/messages`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          body: message.trim(),
+          isInternal: true
+        })
+      });
+
+      if(!res.ok) {
+        EU.toast('Mesaj eklenemedi', 'error');
+        return;
+      }
+
+      EU.toast('Mesaj başarıyla eklendi', 'ok');
+      // Refresh ticket detail
+      showTicketDetail(ticketId);
+    } catch(e) {
+      console.error('Add message error:', e);
+      EU.toast('Mesaj eklenirken hata oluştu', 'error');
+    }
+  };
+})();
+</script>
+</body>
+</html>

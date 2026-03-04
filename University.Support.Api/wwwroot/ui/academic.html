@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Akademisyen | Üniversite Ticket Sistemi</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <script src="/ui/assets/icons.js"></script>
+  <script src="/ui/assets/app.js"></script>
+  <script>
+    // CRITICAL: Academic role guard - must be first script
+    if(!EU.guard("Academic")) {
+      // guard() will redirect to unauthorized.html
+    }
+  </script>
+</head>
+<body>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <!-- Sidebar will be generated dynamically -->
+    </aside>
+
+    <main class="content">
+      <div class="topbar">
+        <div class="hgroup">
+          <div class="h1">Akademisyen Paneli</div>
+          <div class="h2">Ticket oluştur, kendi ticketlarını takip et.</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <div class="user-context">
+            <div class="user-avatar" id="userAvatar"></div>
+            <div class="user-info">
+              <div class="user-name" id="userName"></div>
+              <div class="user-role">Akademisyen</div>
+            </div>
+          </div>
+          <button class="theme-toggle" onclick="EU.toggleTheme()" title="Tema Değiştir">
+            <span id="themeIcon"></span>
+          </button>
+          <div class="notification-btn" title="Bildirimler">
+            <span class="notification-icon" id="notificationIcon"></span>
+            <span class="notification-badge" style="display:none;">0</span>
+          </div>
+          <div class="ad-status disconnected">
+            <span class="ad-dot"></span>
+            <span class="ad-text">AD Bağlantısız</span>
+          </div>
+          <a class="btn" href="/ui/index.html">Geri</a>
+        </div>
+      </div>
+
+      <div class="card grid2">
+        <!-- Sol: Yeni Ticket -->
+        <section>
+          <div style="display:flex; align-items:end; justify-content:space-between; gap:10px">
+            <div>
+              <div style="font-weight:900; font-size:16px">Yeni Ticket</div>
+              <div class="meta">Sadece problem/kategori seç. Öncelik sistem tarafından yönetilir.</div>
+            </div>
+            <span class="pill">Priority: Sistem</span>
+          </div>
+
+          <div style="margin-top:12px; display:grid; gap:10px">
+            <input id="subject" class="inp" placeholder="Konu (örn: Yazıcı toner bitti)" />
+
+            <select id="category">
+              <option value="General">Genel</option>
+              <option value="Printer">Yazıcı / Toner</option>
+              <option value="Network">Ağ / İnternet</option>
+              <option value="Account">Hesap / Giriş</option>
+              <option value="Software">Yazılım</option>
+              <option value="Hardware">Donanım</option>
+            </select>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px">
+              <input id="location" class="inp" placeholder="Lokasyon (örn: A Blok 2. Kat)" />
+              <input id="serial" class="inp" placeholder="Seri No (opsiyonel)" />
+            </div>
+
+            <textarea id="message" rows="5" placeholder="Açıklama" class="inp"></textarea>
+
+            <button class="btn btn-primary block" id="sendBtn">Ticket Gönder</button>
+          </div>
+        </section>
+
+        <!-- Sağ: Ticketlarım + Chat -->
+        <section>
+          <div style="display:flex; justify-content:space-between; align-items:end; gap:10px">
+            <div>
+              <div style="font-weight:900; font-size:16px">Ticketlarım</div>
+              <div class="meta">Bir ticket seç → mesajları gör → mesaj gönder.</div>
+            </div>
+            <span class="pill" id="selPill">Seçili: -</span>
+          </div>
+
+          <div id="myTickets" class="list" style="margin-top:12px"></div>
+
+          <div style="margin-top:12px; font-weight:900">Mesajlar</div>
+          <div id="chat" class="chat" style="margin-top:8px">
+            <div class="meta">Henüz ticket seçilmedi.</div>
+          </div>
+
+          <div style="display:grid; gap:10px; margin-top:10px">
+            <textarea id="chatText" rows="3" class="inp" placeholder="IT ekibine mesaj yaz..."></textarea>
+            <button class="btn btn-primary" id="sendMsgBtn">Mesaj Gönder</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (() => {
+      // Initialize UI elements with proper values
+      const EU_USER = EU.getUser() || "academic1";
+      document.getElementById("userName").textContent = EU_USER;
+      document.getElementById("userAvatar").textContent = EU_USER.charAt(0).toUpperCase();
+      
+      // Theme icon
+      EU.initThemeIcon();
+      
+      // Notification icon
+      document.getElementById("notificationIcon").innerHTML = EUIcons.get('info');
+
+      const myTickets = document.getElementById("myTickets");
+      const selPill = document.getElementById("selPill");
+      const chat = document.getElementById("chat");
+
+      let selectedTicketId = null;
+
+      async function loadMine(){
+        myTickets.innerHTML = "<div class='meta'>Yükleniyor...</div>";
+        const res = await EU.api("/api/tickets/mine");
+        if(!res.ok){
+          myTickets.innerHTML = "<div class='meta'>Ticketlar alınamadı.</div>";
+          EU.toast("Ticketlar alınamadı", "bad");
+          return;
+        }
+        const data = await EU.readJson(res) || [];
+        myTickets.innerHTML = "";
+
+        if(!data.length){
+          myTickets.innerHTML = "<div class='meta'>Henüz ticket yok.</div>";
+          return;
+        }
+
+        data.forEach(t => {
+          const div = document.createElement("div");
+          div.className = "item";
+          div.dataset.id = t.id;
+          div.innerHTML = `
+            <div style="font-weight:900">#${t.id} — ${t.ticketNo}</div>
+            <div style="margin-top:6px">${t.subject || "-"}</div>
+            <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap">
+              <span class="pill">Durum: ${t.status || "-"}</span>
+              <span class="pill">Kategori: ${t.category || "-"}</span>
+            </div>
+          `;
+          div.onclick = () => selectTicket(t.id, div);
+          myTickets.appendChild(div);
+        });
+      }
+
+      async function selectTicket(id, el){
+        selectedTicketId = id;
+        selPill.textContent = "Seçili: #" + id;
+
+        document.querySelectorAll(".item").forEach(x => x.classList.remove("active"));
+        el.classList.add("active");
+
+        await loadMessages(id);
+      }
+
+      async function loadMessages(id){
+        chat.innerHTML = "<div class='meta'>Mesajlar yükleniyor...</div>";
+        const res = await EU.api(`/api/tickets/${id}/messages`);
+        if(!res.ok){
+          chat.innerHTML = "<div class='meta'>Mesajlar alınamadı.</div>";
+          EU.toast("Mesajlar alınamadı", "bad");
+          return;
+        }
+        const msgs = await EU.readJson(res) || [];
+        chat.innerHTML = "";
+
+        if(!msgs.length){
+          chat.innerHTML = "<div class='meta'>Henüz mesaj yok.</div>";
+          return;
+        }
+
+        msgs.forEach(m => {
+          const isMe = (m.authorUpn || "").toLowerCase() === EU_USER.toLowerCase();
+          const b = document.createElement("div");
+          b.className = "msg" + (isMe ? " me" : "");
+          b.innerHTML = `
+            <div class="who">${m.authorUpn || "-"}</div>
+            <div class="body">${m.body || ""}</div>
+            <div class="when">${m.createdAt ? new Date(m.createdAt).toLocaleString() : "-"}</div>
+          `;
+          chat.appendChild(b);
+        });
+        chat.scrollTop = chat.scrollHeight;
+      }
+
+      document.getElementById("sendBtn").onclick = async () => {
+        const payload = {
+          subject: document.getElementById("subject").value,
+          category: document.getElementById("category").value,
+          // ✅ priority yok (UI’den kaldırdık). Backend sabitlemeli.
+          location: document.getElementById("location").value,
+          relatedSerialNo: document.getElementById("serial").value,
+          message: document.getElementById("message").value
+        };
+
+        const res = await EU.api("/api/tickets", {
+          method:"POST",
+          headers:{ "Content-Type":"application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        if(!res.ok){
+          EU.toast("Ticket oluşturulamadı", "bad");
+          return;
+        }
+        EU.toast("Ticket oluşturuldu", "ok");
+        document.getElementById("subject").value = "";
+        document.getElementById("message").value = "";
+        await loadMine();
+      };
+
+      document.getElementById("sendMsgBtn").onclick = async () => {
+        if(!selectedTicketId) return EU.toast("Önce ticket seç", "warn");
+        const body = document.getElementById("chatText").value.trim();
+        if(!body) return EU.toast("Mesaj boş olamaz", "warn");
+
+        const res = await EU.api(`/api/tickets/${selectedTicketId}/messages`, {
+          method:"POST",
+          headers:{ "Content-Type":"application/json" },
+          body: JSON.stringify({ body, isInternal:false })
+        });
+
+        if(!res.ok) return EU.toast("Mesaj gönderilemedi", "bad");
+        document.getElementById("chatText").value = "";
+        EU.toast("Mesaj gönderildi", "ok");
+        await loadMessages(selectedTicketId);
+      };
+
+      // Generate dynamic sidebar
+      const role = EU.getRole();
+      EU.generateSidebar(role, 'academic');
+      
+      loadMine();
+    })();
+  </script>
+</body>
+</html>

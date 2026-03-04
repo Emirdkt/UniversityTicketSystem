@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Envanter Yönetimi | Üniversite Ticket Sistemi</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <link rel="stylesheet" href="/ui/assets/app.css" />
+  <script src="/ui/assets/icons.js"></script>
+  <script src="/ui/assets/app.js"></script>
+  <script>
+    // ✅ CRITICAL: Admin/IT role guard
+    if(!EU.guard(["Admin", "IT"])) {
+      // guard() will redirect to unauthorized.html
+    }
+  </script>
+  <style>
+    .filters {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .filters .inp {
+      flex: 1;
+      min-width: 200px;
+    }
+    .asset-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+    }
+    .asset-table th,
+    .asset-table td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .asset-table th {
+      background: var(--bg);
+      font-weight: 600;
+    }
+    .asset-table tr:hover {
+      background: var(--bg);
+    }
+    .status-badge {
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .status-bosta { background: #48bb78; color: white; }
+    .status-zimmetli { background: #ed8936; color: white; }
+    .status-serviste { background: #f56565; color: white; }
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal.active {
+      display: flex;
+    }
+    .modal-content {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 24px;
+      width: 90%;
+      max-width: 600px;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--muted);
+    }
+    .form-grid {
+      display: grid;
+      gap: 16px;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+    }
+    .empty-state-icon {
+      font-size: 64px;
+      margin-bottom: 16px;
+      opacity: 0.3;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <div class="topbar">
+        <div class="hgroup">
+          <div class="h1">Envanter Yönetimi</div>
+          <div class="h2">Varlıkları görüntüle, ekle ve düzenle</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <div class="user-context">
+            <div class="user-avatar" id="userAvatar"></div>
+            <div class="user-info">
+              <div class="user-name" id="userName"></div>
+              <div class="user-role" id="userRole"></div>
+            </div>
+          </div>
+          <button class="theme-toggle" onclick="EU.toggleTheme()" title="Tema Değiştir">
+            <span id="themeIcon"></span>
+          </button>
+          <button class="btn" onclick="EU.logout()">Çıkış</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <input type="text" class="inp" id="searchAssets" placeholder="Varlık ara (kod, ürün, seri no)..." />
+          <select class="inp" id="filterStatus" style="max-width:200px">
+            <option value="">Tüm Durumlar</option>
+            <option value="Boşta">Boşta</option>
+            <option value="Zimmetli">Zimmetli</option>
+            <option value="Serviste">Serviste</option>
+          </select>
+          <select class="inp" id="filterCategory" style="max-width:200px">
+            <option value="">Tüm Kategoriler</option>
+            <option value="Laptop">Laptop</option>
+            <option value="Masaüstü">Masaüstü</option>
+            <option value="Yazıcı">Yazıcı</option>
+            <option value="Aksesuar">Aksesuar</option>
+            <option value="Ağ Cihazı">Ağ Cihazı</option>
+            <option value="Diğer">Diğer</option>
+          </select>
+          <button class="btn" onclick="openAddAssetModal()">+ Yeni Varlık Ekle</button>
+        </div>
+
+        <div id="assetsContainer"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Add/Edit Asset Modal -->
+  <div id="assetModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Yeni Varlık Ekle</h2>
+        <button class="modal-close" onclick="closeAssetModal()">&times;</button>
+      </div>
+      <form id="assetForm" class="form-grid" onsubmit="return false;">
+        <input type="hidden" id="assetId" />
+        <div>
+          <label class="label">Varlık Kodu *</label>
+          <input type="text" class="inp" id="assetTag" required />
+        </div>
+        <div>
+          <label class="label">Ürün Adı *</label>
+          <input type="text" class="inp" id="productName" required />
+        </div>
+        <div>
+          <label class="label">Seri Numarası *</label>
+          <input type="text" class="inp" id="serialNumber" required />
+        </div>
+        <div>
+          <label class="label">Kategori *</label>
+          <select class="inp" id="category" required>
+            <option value="">Seçiniz</option>
+            <option value="Laptop">Laptop</option>
+            <option value="Masaüstü">Masaüstü</option>
+            <option value="Yazıcı">Yazıcı</option>
+            <option value="Aksesuar">Aksesuar</option>
+            <option value="Ağ Cihazı">Ağ Cihazı</option>
+            <option value="Diğer">Diğer</option>
+          </select>
+        </div>
+        <div>
+          <label class="label">Durum *</label>
+          <select class="inp" id="status" required>
+            <option value="Boşta">Boşta</option>
+            <option value="Zimmetli">Zimmetli</option>
+            <option value="Serviste">Serviste</option>
+          </select>
+        </div>
+        <div>
+          <label class="label">Lokasyon</label>
+          <input type="text" class="inp" id="location" placeholder="IT Deposu, Fakülte vb." />
+        </div>
+        <div>
+          <label class="label">Satın Alma Tarihi</label>
+          <input type="date" class="inp" id="purchaseDate" />
+        </div>
+        <div>
+          <label class="label">Notlar</label>
+          <textarea class="inp" id="notes" rows="3" placeholder="Ek bilgiler..."></textarea>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:flex-end">
+          <button type="button" class="btn" style="background:var(--muted)" onclick="closeAssetModal()">İptal</button>
+          <button type="submit" class="btn" onclick="saveAsset()">Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<script>
+(function(){
+  // ✅ Initialize UI
+  EU.initThemeIcon();
+  EU.initUserInfo();
+  
+  // ✅ Generate dynamic sidebar
+  const role = EU.getRole();
+  EU.generateSidebar(role, 'inventory');
+
+  let currentEditId = null;
+  let allAssets = [];
+
+  // ✅ Load assets from API
+  async function loadAssets() {
+    try {
+      EU.showLoading(document.getElementById('assetsContainer'), 'Varlıklar yükleniyor...');
+      const res = await EU.api('/api/assets');
+      if (!res.ok) {
+        throw new Error('API hatası');
+      }
+      allAssets = await EU.readJson(res);
+      renderAssets();
+    } catch (error) {
+      console.error('Assets load error:', error);
+      EU.handleApiError(error);
+      document.getElementById('assetsContainer').innerHTML = `
+        <div class="empty-state">
+          <div class="empty-state-icon">⚠️</div>
+          <h3>Yükleme Hatası</h3>
+          <p>Varlıklar yüklenirken bir hata oluştu.</p>
+          <button class="btn" onclick="loadAssets()" style="margin-top:16px">Tekrar Dene</button>
+        </div>
+      `;
+    }
+  }
+
+  // ✅ Render assets table
+  function renderAssets() {
+    const searchTerm = document.getElementById('searchAssets').value.toLowerCase();
+    const statusFilter = document.getElementById('filterStatus').value;
+    const categoryFilter = document.getElementById('filterCategory').value;
+
+    let filtered = allAssets;
+
+    // Apply filters
+    if (searchTerm) {
+      filtered = filtered.filter(a =>
+        (a.assetTag || '').toLowerCase().includes(searchTerm) ||
+        (a.productName || '').toLowerCase().includes(searchTerm) ||
+        (a.serialNumber || '').toLowerCase().includes(searchTerm)
+      );
+    }
+
+    if (statusFilter) {
+      filtered = filtered.filter(a => a.status === statusFilter);
+    }
+
+    if (categoryFilter) {
+      filtered = filtered.filter(a => a.category === categoryFilter);
+    }
+
+    const container = document.getElementById('assetsContainer');
+
+    if (filtered.length === 0) {
+      container.innerHTML = `
+        <div class="empty-state">
+          <div class="empty-state-icon">📦</div>
+          <h3>Varlık Bulunamadı</h3>
+          <p>Henüz varlık eklenmemiş veya arama kriterlerinize uygun sonuç yok.</p>
+          <button class="btn" onclick="openAddAssetModal()" style="margin-top:16px">Yeni Varlık Ekle</button>
+        </div>
+      `;
+      return;
+    }
+
+    const tableHTML = `
+      <table class="asset-table">
+        <thead>
+          <tr>
+            <th>Varlık Kodu</th>
+            <th>Ürün Adı</th>
+            <th>Seri No</th>
+            <th>Kategori</th>
+            <th>Durum</th>
+            <th>Lokasyon</th>
+            <th>Oluşturulma</th>
+            <th>İşlem</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${filtered.map(asset => `
+            <tr>
+              <td><strong>${asset.assetTag}</strong></td>
+              <td>${asset.productName}</td>
+              <td>${asset.serialNumber}</td>
+              <td>${asset.category}</td>
+              <td><span class="status-badge status-${asset.status.toLowerCase().replace('ı', 'i')}">${asset.status}</span></td>
+              <td>${asset.location || '-'}</td>
+              <td>${new Date(asset.createdAt).toLocaleDateString('tr-TR')}</td>
+              <td>
+                <button class="btn" style="padding:6px 12px;font-size:12px" onclick="editAsset(${asset.id})">Düzenle</button>
+                ${asset.status === 'Boşta' ? `<button class="btn" style="padding:6px 12px;font-size:12px;margin-left:4px" onclick="assignAsset(${asset.id})">Zimmet Ver</button>` : ''}
+              </td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+
+    container.innerHTML = tableHTML;
+  }
+
+  // ✅ Open add modal
+  window.openAddAssetModal = function() {
+    currentEditId = null;
+    document.getElementById('modalTitle').textContent = 'Yeni Varlık Ekle';
+    document.getElementById('assetForm').reset();
+    document.getElementById('assetId').value = '';
+    document.getElementById('assetTag').value = `AST-${Date.now()}`;
+    document.getElementById('status').value = 'Boşta';
+    document.getElementById('purchaseDate').value = new Date().toISOString().split('T')[0];
+    document.getElementById('assetModal').classList.add('active');
+  };
+
+  // ✅ Edit asset
+  window.editAsset = async function(id) {
+    try {
+      EU.showLoading(document.body, 'Varlık yükleniyor...');
+      const res = await EU.api(`/api/assets/${id}`);
+      if (!res.ok) {
+        throw new Error('Varlık yüklenemedi');
+      }
+      const asset = await EU.readJson(res);
+
+      currentEditId = id;
+      document.getElementById('modalTitle').textContent = 'Varlık Düzenle';
+      document.getElementById('assetId').value = asset.id;
+      document.getElementById('assetTag').value = asset.assetTag;
+      document.getElementById('productName').value = asset.productName;
+      document.getElementById('serialNumber').value = asset.serialNumber;
+      document.getElementById('category').value = asset.category;
+      document.getElementById('status').value = asset.status;
+      document.getElementById('location').value = asset.location || '';
+      document.getElementById('purchaseDate').value = asset.purchaseDate ? new Date(asset.purchaseDate).toISOString().split('T')[0] : '';
+      document.getElementById('notes').value = asset.notes || '';
+      document.getElementById('assetModal').classList.add('active');
+    } catch (error) {
+      console.error('Edit asset error:', error);
+      EU.handleApiError(error);
+    } finally {
+      EU.hideLoading(document.body);
+    }
+  };
+
+  // ✅ Save asset
+  window.saveAsset = async function() {
+    const assetData = {
+      assetTag: document.getElementById('assetTag').value.trim(),
+      productName: document.getElementById('productName').value.trim(),
+      serialNumber: document.getElementById('serialNumber').value.trim(),
+      category: document.getElementById('category').value,
+      status: document.getElementById('status').value,
+      location: document.getElementById('location').value.trim(),
+      purchaseDate: document.getElementById('purchaseDate').value,
+      notes: document.getElementById('notes').value.trim()
+    };
+
+    if (!assetData.assetTag || !assetData.productName || !assetData.serialNumber) {
+      EU.toast('Lütfen zorunlu alanları doldurun', 'warn');
+      return;
+    }
+
+    try {
+      EU.showLoading(document.getElementById('assetModal'), 'Kaydediliyor...');
+      let res;
+      if (currentEditId) {
+        res = await EU.api(`/api/assets/${currentEditId}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(assetData)
+        });
+        EU.toast('Varlık güncellendi', 'ok');
+      } else {
+        res = await EU.api('/api/assets', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(assetData)
+        });
+        EU.toast('Varlık eklendi', 'ok');
+      }
+
+      if (!res.ok) {
+        throw new Error('Kaydetme hatası');
+      }
+
+      closeAssetModal();
+      await loadAssets();
+    } catch (error) {
+      console.error('Save asset error:', error);
+      EU.handleApiError(error);
+    } finally {
+      EU.hideLoading(document.getElementById('assetModal'));
+    }
+  };
+
+  // ✅ Close modal
+  window.closeAssetModal = function() {
+    document.getElementById('assetModal').classList.remove('active');
+  };
+
+  // ✅ Assign asset (redirect to assignments page)
+  window.assignAsset = function(assetId) {
+    localStorage.setItem('uts_assign_asset_id', assetId);
+    window.location.href = '/ui/assignments.html';
+  };
+
+  // ✅ Event listeners
+  document.getElementById('searchAssets').addEventListener('input', renderAssets);
+  document.getElementById('filterStatus').addEventListener('change', renderAssets);
+  document.getElementById('filterCategory').addEventListener('change', renderAssets);
+
+  // Close modal on outside click
+  document.getElementById('assetModal').addEventListener('click', (e) => {
+    if (e.target.id === 'assetModal') {
+      closeAssetModal();
+    }
+  });
+
+  // ✅ Initialize
+  renderAssets();
+})();
+</script>
+</body>
+</html>

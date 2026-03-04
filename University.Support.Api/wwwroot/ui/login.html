@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Giriş | Üniversite Ticket Sistemi</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    .login-card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 40px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    .login-logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .login-logo-text {
+      font-size: 48px;
+      font-weight: 900;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .login-title {
+      font-size: 24px;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .login-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .form-input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-size: 14px;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .btn-login {
+      width: 100%;
+      padding: 14px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .btn-login:hover {
+      opacity: 0.9;
+    }
+    .demo-info {
+      margin-top: 20px;
+      padding: 12px;
+      background: var(--bg);
+      border-radius: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <div class="login-logo">
+      <div class="login-logo-text">UTS</div>
+    </div>
+    <h1 class="login-title">Üniversite Ticket Sistemi</h1>
+    <p class="login-subtitle">Giriş yapın</p>
+
+    <form id="loginForm" onsubmit="return false;">
+      <div class="form-group">
+        <label class="form-label">Kullanıcı Adı</label>
+        <input type="text" class="form-input" id="username" placeholder="Kullanıcı adınızı girin" required />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Rol</label>
+        <select class="form-input" id="role" required>
+          <option value="">Rol seçin</option>
+          <option value="Admin">Admin</option>
+          <option value="IT">IT Personeli</option>
+          <option value="Personel">Personel</option>
+          <option value="Akademisyen">Akademisyen</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-login" onclick="handleLogin()">Giriş Yap</button>
+    </form>
+
+    <div class="demo-info">
+      <strong>Demo Mod:</strong> Herhangi bir kullanıcı adı ve rol seçerek giriş yapabilirsiniz.
+    </div>
+  </div>
+
+  <script src="/ui/assets/icons.js"></script>
+  <script src="/ui/assets/app.js"></script>
+  <script>
+    async function handleLogin() {
+      const username = document.getElementById('username').value.trim();
+      const role = document.getElementById('role').value;
+
+      if(!username) {
+        EU.toast('Kullanıcı adı gerekli', 'warn');
+        return;
+      }
+
+      if(!role) {
+        EU.toast('Rol seçiniz', 'warn');
+        return;
+      }
+
+      try {
+        // Call real API for authentication
+        const user = await EU.apiCall('/api/auth/login', {}, { returnJson: true, handleErrors: true });
+
+        // Save user data from API response
+        localStorage.setItem(EU.KEYS.USER, user.upn || user.displayName || username);
+        localStorage.setItem(EU.KEYS.ROLE, user.role || role);
+
+        EU.toast('Giriş başarılı, yönlendiriliyorsunuz...', 'ok');
+
+        // Redirect to role-specific home page
+        setTimeout(() => {
+          window.location.href = EU.getHomePage(user.role || role);
+        }, 500);
+      } catch (error) {
+        EU.toast('Giriş başarısız: ' + error.message, 'error');
+      }
+    }
+
+    // Enter key support
+    document.getElementById('loginForm').addEventListener('keypress', (e) => {
+      if(e.key === 'Enter') {
+        handleLogin();
+      }
+    });
+  </script>
+</body>
+</html>

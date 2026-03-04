@@ -1,0 +1,101 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\academic.html",
+      "PackagePath": "staticwebassets\\ui\\academic.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\admin.html",
+      "PackagePath": "staticwebassets\\ui\\admin.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\akademisyen.html",
+      "PackagePath": "staticwebassets\\ui\\akademisyen.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.css",
+      "PackagePath": "staticwebassets\\ui\\assets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.js",
+      "PackagePath": "staticwebassets\\ui\\assets\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\breadcrumb.js",
+      "PackagePath": "staticwebassets\\ui\\assets\\breadcrumb.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\eu-logo.png",
+      "PackagePath": "staticwebassets\\ui\\assets\\eu-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\icons.js",
+      "PackagePath": "staticwebassets\\ui\\assets\\icons.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\shared-templates.js",
+      "PackagePath": "staticwebassets\\ui\\assets\\shared-templates.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\store.js",
+      "PackagePath": "staticwebassets\\ui\\assets\\store.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\theme.css",
+      "PackagePath": "staticwebassets\\ui\\assets\\theme.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assignments.html",
+      "PackagePath": "staticwebassets\\ui\\assignments.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\index.html",
+      "PackagePath": "staticwebassets\\ui\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\inventory.html",
+      "PackagePath": "staticwebassets\\ui\\inventory.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\it.html",
+      "PackagePath": "staticwebassets\\ui\\it.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\login.html",
+      "PackagePath": "staticwebassets\\ui\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\personel.html",
+      "PackagePath": "staticwebassets\\ui\\personel.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\staff.html",
+      "PackagePath": "staticwebassets\\ui\\staff.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\unauthorized.html",
+      "PackagePath": "staticwebassets\\ui\\unauthorized.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.University.Support.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.University.Support.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.University.Support.Api.props",
+      "PackagePath": "build\\University.Support.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.University.Support.Api.props",
+      "PackagePath": "buildMultiTargeting\\University.Support.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.University.Support.Api.props",
+      "PackagePath": "buildTransitive\\University.Support.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

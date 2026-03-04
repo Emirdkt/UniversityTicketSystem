@@ -1,0 +1,182 @@
+<script src="/ui/assets/shared-templates.js"></script>
+<script>
+  // ✅ CRITICAL: Akademisyen role guard (Admin and IT can also access)
+  (async () => {
+    if(!(await EU.guard(["Admin", "IT", "Akademisyen"]))) {
+      // guard() will redirect to unauthorized.html
+    }
+  })();
+
+  // Generate page using shared template
+  document.write(window.UTS_Templates.generateUserPageTemplate('akademisyen'));
+</script>
+
+<script>
+(function(){
+  // ✅ Initialize UI
+  EU.initThemeIcon();
+  EU.initUserInfo();
+
+  // ✅ Render icons
+  if(window.UTS && window.UTS.icon) {
+    document.getElementById('icon_total').innerHTML = window.UTS.icon('tickets', 32);
+    document.getElementById('icon_open').innerHTML = window.UTS.icon('warning', 32);
+    document.getElementById('icon_progress').innerHTML = window.UTS.icon('refresh', 32);
+    document.getElementById('icon_closed').innerHTML = window.UTS.icon('check', 32);
+  }
+
+  // ✅ Generate dynamic sidebar
+  const role = EU.getRole();
+  EU.generateSidebar(role, 'akademisyen');
+
+  // Tab switching
+  window.switchTab = function(tabName) {
+    // Hide all tabs
+    document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+
+    // Show selected tab
+    document.getElementById('tab_' + tabName).classList.add('active');
+    event.target.classList.add('active');
+  };
+
+  // Handle hash navigation
+  function handleHash() {
+    const hash = window.location.hash.substring(1);
+    const validTabs = ['dashboard', 'create', 'my-tickets'];
+    if (hash && validTabs.includes(hash)) {
+      switchTab(hash);
+    }
+  }
+
+  window.addEventListener('hashchange', handleHash);
+  handleHash(); // Check on load
+
+  // ✅ Load dashboard stats
+  async function loadDashboard() {
+    try {
+      const tickets = await EU.apiCall('/api/tickets/my', {}, {
+        loadingElement: '#stat_totalTickets',
+        errorContext: 'Dashboard istatistikleri'
+      });
+
+      const total = tickets.length;
+      const open = tickets.filter(t => t.status === 'Open').length;
+      const inProgress = tickets.filter(t => t.status === 'InProgress').length;
+      const closed = tickets.filter(t => t.status === 'Closed').length;
+
+      document.getElementById('stat_totalTickets').textContent = total;
+      document.getElementById('stat_openTickets').textContent = open;
+      document.getElementById('stat_inProgressTickets').textContent = inProgress;
+      document.getElementById('stat_closedTickets').textContent = closed;
+    } catch(e) {
+      console.error('Dashboard load error:', e);
+      // Error handling is already done by apiCall
+    }
+  }
+
+  // ✅ Load my tickets
+  async function loadMyTickets() {
+    try {
+      const res = await EU.api('/api/tickets/my');
+      if(!res.ok) {
+        document.getElementById('myTicketsList').innerHTML = '<p class="meta">Talepler yüklenemedi</p>';
+        return;
+      }
+      const tickets = await EU.readJson(res);
+
+      if(!tickets || tickets.length === 0) {
+        document.getElementById('myTicketsList').innerHTML = '<p class="meta">Henüz talep oluşturmadınız</p>';
+        return;
+      }
+
+      const html = tickets.map(t => {
+        const statusClass = t.status === 'Open' ? 'status-open' : t.status === 'InProgress' ? 'status-progress' : 'status-closed';
+        return `
+          <div class="list-item">
+            <div class="list-item-row">
+              <div>
+                <strong>#${t.id} - ${t.subject || 'Başlıksız'}</strong>
+                <div class="meta">Kategori: ${t.category || '-'} | Oluşturma: ${new Date(t.createdAt).toLocaleDateString()}</div>
+              </div>
+              <span class="pill ${statusClass}">${t.status || '-'}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('myTicketsList').innerHTML = html;
+    } catch(e) {
+      console.error('My tickets load error:', e);
+    }
+  }
+
+  // ✅ Create ticket
+  window.createTicket = async function() {
+    const subject = document.getElementById('ticketSubject').value.trim();
+    const category = document.getElementById('ticketCategory').value;
+    const location = document.getElementById('ticketLocation').value.trim();
+    const serial = document.getElementById('ticketSerial').value.trim();
+    const message = document.getElementById('ticketMessage').value.trim();
+
+    if(!subject) {
+      EU.toast('Konu zorunludur', 'warn');
+      return;
+    }
+
+    if(!category) {
+      EU.toast('Kategori seçiniz', 'warn');
+      return;
+    }
+
+    if(!message) {
+      EU.toast('Açıklama zorunludur', 'warn');
+      return;
+    }
+
+    try {
+      const res = await EU.api('/api/tickets', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          subject,
+          category,
+          location,
+          relatedSerialNo: serial,
+          message
+        })
+      });
+
+      if(!res.ok) {
+        EU.toast('Talep oluşturulamadı', 'error');
+        return;
+      }
+
+      EU.toast('Talep başarıyla oluşturuldu', 'ok');
+
+      // Clear form
+      document.getElementById('ticketSubject').value = '';
+      document.getElementById('ticketCategory').value = '';
+      document.getElementById('ticketLocation').value = '';
+      document.getElementById('ticketSerial').value = '';
+      document.getElementById('ticketMessage').value = '';
+
+      // Reload data
+      loadDashboard();
+      loadMyTickets();
+
+      // Switch to my tickets tab
+      switchTab('my-tickets');
+    } catch(e) {
+      console.error('Create ticket error:', e);
+      EU.toast('Talep oluşturulurken hata oluştu', 'error');
+    }
+  };
+
+  // Initialize
+  loadDashboard();
+  loadMyTickets();
+})();
+</script>
+</body>
+</html>

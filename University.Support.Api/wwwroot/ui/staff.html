@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IT Personeli | Üniversite Ticket Sistemi</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <link rel="stylesheet" href="/ui/assets/app.css" />
+  <script src="/ui/assets/icons.js"></script>
+  <script src="/ui/assets/app.js"></script>
+  <script>
+    // CRITICAL: Staff role guard - must be first script
+    if(!University.guard("Staff")) {
+      // guard() will redirect to unauthorized.html
+    }
+  </script>
+
+  <style>
+    .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .tabbtn{cursor:pointer}
+    .grid{display:grid;gap:10px;margin-top:14px}
+    .row{
+      padding:12px;border-radius:14px;border:1px solid var(--line);
+      background:#ffffff;
+    }
+    .row h3{margin:0 0 6px;font-size:16px}
+    .meta{color:var(--muted);font-size:13px;line-height:1.45}
+    .out{
+      margin:0;padding:12px;border-radius:14px;border:1px solid var(--line);
+      background:#f8faff;min-height:90px;overflow:auto;white-space:pre-wrap;
+      display:none;
+    }
+    .stat{font-size:32px;font-weight:800;margin-top:6px}
+    .icon{margin-right:8px;display:inline-flex;align-items:center}
+  </style>
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <!-- Sidebar will be generated dynamically -->
+    </aside>
+
+    <main class="content">
+      <div class="topbar">
+        <div class="hgroup">
+          <div class="h1">IT Personeli Paneli</div>
+          <div class="h2">Ticket yönetimi, envanter ve zimmet işlemleri.</div>
+        </div>
+        <div class="topbar-actions">
+          <div class="user-context">
+            <div class="user-avatar" id="userAvatar"></div>
+            <div class="user-info">
+              <div class="user-name" id="userName"></div>
+              <div class="user-role">IT Personeli</div>
+            </div>
+          </div>
+          <button class="theme-toggle" onclick="EU.toggleTheme()" title="Tema Değiştir">
+            <span id="themeIcon"></span>
+          </button>
+          <div class="notification-btn" title="Bildirimler">
+            <span class="notification-icon" id="notificationIcon"></span>
+            <span class="notification-badge" style="display:none;">0</span>
+          </div>
+          <div class="ad-status disconnected">
+            <span class="ad-dot"></span>
+            <span class="ad-text">AD Bağlantısız</span>
+          </div>
+          <a class="btn" href="/ui/index.html">Geri</a>
+        </div>
+      </div>
+
+    <main class="card">
+      <div class="tabs">
+        <button class="btn tabbtn active" data-tab="tickets">Ticket Havuzu</button>
+        <button class="btn tabbtn" data-tab="assets">Envanter</button>
+        <button class="btn tabbtn" data-tab="assignments">Zimmetler</button>
+        <button class="btn" id="refreshBtn">Yenile</button>
+      </div>
+
+      <!-- DASHBOARD -->
+      <section id="dashboard" style="margin-top:14px">
+        <div class="stats-grid">
+          <div class="row">
+            <h3><span class="icon" id="icon_tickets"></span> Toplam Ticket</h3>
+            <div id="d_totalTickets" class="stat">-</div>
+          </div>
+          <div class="row">
+            <h3><span class="icon" id="icon_warning"></span> Açık Ticket</h3>
+            <div id="d_openTickets" class="stat">-</div>
+          </div>
+          <div class="row">
+            <h3><span class="icon" id="icon_assets"></span> Toplam Cihaz</h3>
+            <div id="d_totalAssets" class="stat">-</div>
+          </div>
+          <div class="row">
+            <h3><span class="icon" id="icon_assignments"></span> Aktif Zimmet</h3>
+            <div id="d_activeAssignments" class="stat">-</div>
+          </div>
+        </div>
+      </section>
+
+      <pre id="err" class="out"></pre>
+
+      <!-- ===========================
+           TICKETS TAB
+      ============================ -->
+      <section id="tab-tickets" style="display:grid;gap:14px;margin-top:14px">
+        <div class="panelGrid">
+
+          <!-- SOL: Ticket listesi -->
+          <div>
+            <div id="ticketList" class="grid"></div>
+          </div>
+
+          <!-- SAĞ: İşlemler + Filtre + Detay -->
+          <div class="sideForm">
+            <h1 style="margin:0 0 8px">Ticket İşlemleri</h1>
+            <p class="muted" style="margin:0 0 12px">Listeden bir ticket seç. SLA durumunu ve logları burada gör.</p>
+
+            <!-- Filtre -->
+            <div style="display:grid;gap:10px;margin-bottom:12px">
+              <select id="f_status" class="inp">
+                <option value="all">Tümü</option>
+                <option value="Open">Open</option>
+                <option value="InProgress">InProgress</option>
+                <option value="Closed">Closed</option>
+              </select>
+
+              <select id="f_sla" class="inp">
+                <option value="all">SLA: Tümü</option>
+                <option value="ok">SLA: OK (yeşil)</option>
+                <option value="warn">SLA: Yaklaşıyor (sarı)</option>
+                <option value="breach">SLA: Geçti (kırmızı)</option>
+              </select>
+
+              <button class="btn" id="applyFilter">Filtre Uygula</button>
+            </div>
+
+            <hr style="border:none;border-top:1px solid var(--line);margin:10px 0">
+
+            <!-- Atama / Kapatma / Güncelleme -->
+            <div style="display:grid;gap:10px">
+              <input id="t_id" class="inp" placeholder="TicketId (listeden seçince dolar)" />
+              <input id="t_assignTo" class="inp" placeholder="AssignedToUpn (örn it3)" />
+              <button class="btn" id="btnAssign">Ata / Güncelle</button>
+
+              <input id="t_reassignTo" class="inp" placeholder="Yeni AssignedToUpn (reassign için)" />
+              <button class="btn" id="btnReassign">Yeniden Ata</button>
+
+              <input id="t_subject" class="inp" placeholder="Yeni Konu (güncelleme için)" />
+              <input id="t_category" class="inp" placeholder="Yeni Kategori" />
+              <input id="t_priority" class="inp" placeholder="Yeni Öncelik" />
+              <input id="t_location" class="inp" placeholder="Yeni Lokasyon" />
+              <input id="t_serial" class="inp" placeholder="Yeni SeriNo" />
+              <textarea id="t_note" class="inp" rows="2" placeholder="Güncelleme Notu"></textarea>
+              <button class="btn" id="btnUpdate">Ticket Güncelle</button>
+
+              <input id="t_closeId" class="inp" placeholder="Kapatılacak TicketId" />
+              <button class="btn" id="btnClose">Ticket Kapat</button>
+
+              <pre id="ticketOut" class="out"></pre>
+            </div>
+
+            <hr style="border:none;border-top:1px solid var(--line);margin:14px 0">
+
+            <!-- Detay + Log -->
+            <h1 style="margin:0 0 8px">Ticket Detayı</h1>
+            <div id="ticketDetail" class="grid">
+              <div class="meta">Bir ticket seçince detay burada açılacak.</div>
+            </div>
+
+            <h1 style="margin:18px 0 8px">Mesajlar</h1>
+            <div id="ticketMessages" class="grid">
+              <div class="meta">Mesajlar burada görünecek.</div>
+            </div>
+
+            <div style="display:grid;gap:10px;margin-top:12px">
+              <textarea id="newMessage" class="inp" rows="3" placeholder="Yeni mesaj ekle..."></textarea>
+              <label><input type="checkbox" id="isInternal" checked> İç mesaj (staff only)</label>
+              <button class="btn" id="sendMessageBtn">Mesaj Gönder</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===========================
+           ASSETS TAB
+      ============================ -->
+      <section id="tab-assets" style="display:none">
+        <div class="panelGrid" style="margin-top:14px">
+          <!-- SOL -->
+          <div>
+            <h1 style="margin:0 0 8px">Envanter</h1>
+            <p class="muted" style="margin:0 0 12px">Cihaz listesi. Seri No unique.</p>
+            <div id="assetsList" class="grid"></div>
+          </div>
+
+          <!-- SAĞ -->
+          <div class="sideForm">
+            <h1 style="margin:0 0 8px">Cihaz Ekle</h1>
+            <p class="muted" style="margin:0 0 12px">Depoya yeni ürün gir.</p>
+
+            <div style="display:grid;gap:10px">
+              <input id="a_tag" class="inp" placeholder="AssetTag (örn EU-PC-001)" />
+              <input id="a_name" class="inp" placeholder="Ad (örn Dell Optiplex)" />
+              <input id="a_type" class="inp" placeholder="Tip (PC/Printer/Monitor...)" value="PC" />
+              <input id="a_brand" class="inp" placeholder="Marka (opsiyonel)" />
+              <input id="a_model" class="inp" placeholder="Model (opsiyonel)" />
+              <input id="a_serial" class="inp" placeholder="Seri No (zorunlu)" />
+              <input id="a_loc" class="inp" placeholder="Lokasyon (örn IT Depo)" value="IT Depo" />
+              <button class="btn" id="addAssetBtn">Kaydet</button>
+              <pre id="assetOut" class="out"></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================
+           ASSIGNMENTS TAB
+      ============================ -->
+      <section id="tab-assignments" style="display:none">
+        <div class="panelGrid" style="margin-top:14px">
+          <!-- SOL -->
+          <div>
+            <h1 style="margin:0 0 8px">Zimmet Kayıtları</h1>
+            <p class="muted" style="margin:0 0 12px">Aktif / iade kayıtları.</p>
+            <div id="assignList" class="grid"></div>
+          </div>
+
+          <!-- SAĞ -->
+          <div class="sideForm">
+            <h1 style="margin:0 0 8px">Zimmet Oluştur</h1>
+            <p class="muted" style="margin:0 0 12px">AssetId + AssignedToUpn ile zimmetle.</p>
+
+            <div style="display:grid;gap:10px">
+              <input id="z_assetId" class="inp" placeholder="AssetId (örn 1)" />
+              <input id="z_to" class="inp" placeholder="AssignedToUpn (örn akademisyen1)" />
+              <textarea id="z_note" class="inp" rows="3" placeholder="Not (opsiyonel)"></textarea>
+              <button class="btn" id="assignBtn">Zimmetle</button>
+
+              <h1 style="margin:18px 0 8px">Zimmet İade</h1>
+              <input id="r_assignId" class="inp" placeholder="AssignmentId (örn 1)" />
+              <input id="r_note" class="inp" placeholder="İade notu (opsiyonel)" />
+              <button class="btn" id="returnBtn">İade Al</button>
+
+              <pre id="assignOut" class="out"></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+<script>
+  // Initialize UI elements with proper values
+  (function initUI() {
+    // User info
+    const userName = EU.getUser() || "IT Personeli";
+    document.getElementById("userName").textContent = userName;
+    document.getElementById("userAvatar").textContent = userName.charAt(0).toUpperCase();
+    
+    // Theme icon
+    EU.initThemeIcon();
+    
+    // Dashboard icons
+    document.getElementById("icon_tickets").innerHTML = EUIcons.get('tickets');
+    document.getElementById("icon_warning").innerHTML = EUIcons.get('warning');
+    document.getElementById("icon_assets").innerHTML = EUIcons.get('assets');
+    document.getElementById("icon_assignments").innerHTML = EUIcons.get('assignments');
+    document.getElementById("notificationIcon").innerHTML = EUIcons.get('info');
+    
+    // Generate dynamic sidebar
+    const role = EU.getRole();
+    EU.generateSidebar(role, 'staff');
+  })();
+
+/* =======================
+   USER HEADERS (mock auth)
+======================= */
+const EU_USER = localStorage.getItem("eu_user") || "it1";
+const EU_ROLE = localStorage.getItem("eu_role") || "Staff";
+const H = (extra) => Object.assign({ "X-User": EU_USER, "X-Role": EU_ROLE }, extra || {});
+
+/* =======================
+   HELPERS
+======================= */
+const err = document.getElementById("err");
+function showErr(t){ err.style.display="block"; err.textContent=t; }
+function clearErr(){ err.style.display="none"; err.textContent=""; }
+function showOut(id,t){ const el=document.getElementById(id); el.style.display="block"; el.textContent=t; }
+async function readText(res){ try{return await res.text();}catch{return "";} }
+async function readJson(res){ const t=await readText(res); try{return JSON.parse(t);}catch{return null;} }
+
+/* =======================
+   TABS
+======================= */
+const tabBtns=[...document.querySelectorAll(".tabbtn")];
+function setTab(name){
+  tabBtns.forEach(b=>b.classList.toggle("active", b.dataset.tab===name));
+  document.getElementById("tab-tickets").style.display = (name==="tickets")?"grid":"none";
+  document.getElementById("tab-assets").style.display = (name==="assets")?"block":"none";
+  document.getElementById("tab-assignments").style.display = (name==="assignments")?"block":"none";
+}
+tabBtns.forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
+
+/* =======================
+   DASHBOARD
+======================= */
+async function loadDashboard(){
+  const dashboard = document.getElementById("dashboard");
+  dashboard.classList.add("loading-overlay");
+
+  try{
+    const res = await fetch("/api/dashboard/staff", { headers: H() });
+    if(!res.ok){ showErr(`DASHBOARD ${res.status}\n` + await readText(res)); return; }
+    const d = await readJson(res) || {};
+    document.getElementById("d_totalTickets").textContent = d.totalTickets ?? 0;
+    document.getElementById("d_openTickets").textContent = d.openTickets ?? 0;
+    document.getElementById("d_totalAssets").textContent = d.totalAssets ?? 0;
+    document.getElementById("d_activeAssignments").textContent = d.activeAssignments ?? 0;
+  }catch(e){ showErr("Dashboard hata: " + e.message); }
+  finally{
+    dashboard.classList.remove("loading-overlay");
+  }
+}
+
+/* =======================
+   TICKETS LIST
+======================= */
+async function loadTickets(){
+  const host = document.getElementById("ticketList");
+  host.innerHTML="Yükleniyor...";
+  try{
+    const res = await fetch("/api/tickets", { headers: H() });
+    if(!res.ok){ host.innerHTML=""; showErr(`TICKETS ${res.status}\n` + await readText(res)); return; }
+    const data = await readJson(res) || [];
+    host.innerHTML="";
+    if(!data.length){ host.innerHTML="<div class='meta'>Henüz ticket yok.</div>"; return; }
+
+    data.forEach(t=>{
+      const div=document.createElement("div");
+      div.className="row";
+      div.style.cursor="pointer";
+      div.innerHTML = `
+        <h3>#${t.id} — ${t.ticketNo ?? "-"} — ${t.subject ?? "-"}</h3>
+        <div class="meta">
+          <span class="pill">Kategori: ${t.category ?? "-"}</span>
+          <span class="pill">Öncelik: ${t.priority ?? "-"}</span>
+          <span class="pill">Durum: ${t.status ?? "-"}</span>
+        </div>
+        <div class="meta">
+          <span class="pill">Oluşturan: ${t.createdByUpn ?? "-"}</span>
+          <span class="pill">Atanan: ${t.assignedToUpn ?? "-"}</span>
+        </div>
+        <div class="meta">Lokasyon: ${t.location ?? "-"} | SeriNo: ${t.relatedSerialNo ?? "-"}</div>
+        <div style="margin-top:8px;">
+          ${(EU_ROLE === "Admin" || EU_ROLE === "Staff" || EU_ROLE === "Manager") ? `<button class="btn btn-danger" onclick="deleteTicket(${t.id}, event)">Sil</button>` : ''}
+        </div>
+      `;
+      div.onclick = async ()=>{
+        document.getElementById("t_id").value = t.id;
+        document.getElementById("t_closeId").value = t.id;
+        await loadTicketDetail(t.id);
+        await loadTicketMessages(t.id);
+      };
+      host.appendChild(div);
+    });
+  }catch(e){
+    host.innerHTML="";
+    showErr("Ticket yükleme hata: " + e.message);
+  }
+}
+
+/* =======================
+   TICKET ACTIONS (bind once)
+======================= */
+document.getElementById("btnAssign").onclick = async ()=>{
+  clearErr();
+  const ticketId = parseInt(document.getElementById("t_id").value || "0",10);
+  const assignedToUpn = (document.getElementById("t_assignTo").value||"").trim();
+  if(!ticketId){ showOut("ticketOut","TicketId boş."); return; }
+  if(!assignedToUpn){ showOut("ticketOut","AssignedToUpn boş."); return; }
+
+  const res = await fetch("/api/tickets/assign",{
+    method:"POST",
+    headers: H({ "Content-Type":"application/json" }),
+    body: JSON.stringify({ ticketId, assignedToUpn })
+  });
+
+  const text = await readText(res);
+  if(!res.ok){ showOut("ticketOut", `HATA ${res.status}\n${text}`); return; }
+  showOut("ticketOut","Ticket atandı.");
+  await loadDashboard(); await loadTickets();
+};
+
+document.getElementById("btnReassign").onclick = async ()=>{
+  clearErr();
+  const ticketId = parseInt(document.getElementById("t_id").value || "0",10);
+  const assignedToUpn = (document.getElementById("t_reassignTo").value||"").trim();
+  if(!ticketId){ showOut("ticketOut","TicketId boş."); return; }
+  if(!assignedToUpn){ showOut("ticketOut","Yeni AssignedToUpn boş."); return; }
+
+  const res = await fetch("/api/tickets/reassign",{
+    method:"POST",
+    headers: H({ "Content-Type":"application/json" }),
+    body: JSON.stringify({ ticketId, assignedToUpn })
+  });
+
+  const text = await readText(res);
+  if(!res.ok){ showOut("ticketOut", `HATA ${res.status}\n${text}`); return; }
+  showOut("ticketOut","Ticket yeniden atandı.");
+  await loadDashboard(); await loadTickets();
+};
+
+document.getElementById("btnUpdate").onclick = async ()=>{
+  clearErr();
+  const ticketId = parseInt(document.getElementById("t_id").value || "0",10);
+  const subject = (document.getElementById("t_subject").value||"").trim() || null;
+  const category = (document.getElementById("t_category").value||"").trim() || null;
+  const priority = (document.getElementById("t_priority").value||"").trim() || null;
+  const location = (document.getElementById("t_location").value||"").trim() || null;
+  const relatedSerialNo = (document.getElementById("t_serial").value||"").trim() || null;
+  const note = (document.getElementById("t_note").value||"").trim() || null;
+
+  if(!ticketId){ showOut("ticketOut","TicketId boş."); return; }
+
+  const payload = {};
+  if(subject) payload.subject = subject;
+  if(category) payload.category = category;
+  if(priority) payload.priority = priority;
+  if(location) payload.location = location;
+  if(relatedSerialNo) payload.relatedSerialNo = relatedSerialNo;
+  if(note) payload.note = note;
+
+  const res = await fetch(`/api/tickets/${ticketId}`,{
+    method:"PUT",
+    headers: H({ "Content-Type":"application/json" }),
+    body: JSON.stringify(payload)
+  });
+
+  const text = await readText(res);
+  if(!res.ok){ showOut("ticketOut", `HATA ${res.status}\n${text}`); return; }
+  showOut("ticketOut","Ticket güncellendi.");
+  await loadDashboard(); await loadTickets();
+};
+
+document.getElementById("btnClose").onclick = async ()=>{
+  clearErr();
+  const ticketId = parseInt(document.getElementById("t_closeId").value || "0",10);
+  if(!ticketId){ showOut("ticketOut","TicketId boş."); return; }
+
+  const res = await fetch("/api/tickets/close",{
+    method:"POST",
+    headers: H({ "Content-Type":"application/json" }),
+    body: JSON.stringify({ ticketId, note:null })
+  });
+
+  const text = await readText(res);
+  if(!res.ok){ showOut("ticketOut", `HATA ${res.status}\n${text}`); return; }
+  showOut("ticketOut","Ticket kapatıldı.");
+  await loadDashboard(); await loadTickets();
+};
+
+async function deleteTicket(id, event){
+  event.stopPropagation();
+  if(!confirm("Bu ticket'i silmek istediğinizden emin misiniz?")) return;
+  clearErr();
+  const res = await fetch(`/api/tickets/${id}`, { method: "DELETE", headers: H() });
+  const text = await readText(res);
+  if(!res.ok){ showOut("ticketOut", `HATA ${res.status}\n${text}`); return; }
+  showOut("ticketOut","Ticket silindi.");
+  await loadDashboard(); await loadTickets();
+}
+
+/* =======================
+   ASSETS
+======================= */
+async function loadAssets(){
+  const host=document.getElementById("assetsList");
+  host.innerHTML="Yükleniyor...";
+  const res=await fetch("/api/assets",{headers:H()});
+  const text=await readText(res);
+  if(!res.ok){ host.innerHTML=""; showErr(`ASSETS ${res.status}\n${text}`); return; }
+  const data=JSON.parse(text)||[];
+  host.innerHTML="";
+  if(!data.length){ host.innerHTML="<div class='meta'>Henüz cihaz yok.</div>"; return; }
+  data.forEach(a=>{
+    const div=document.createElement("div");
+    div.className="row";
+    div.innerHTML=`
+      <h3>#${a.id} — ${a.assetTag ?? "-"} — ${a.name ?? "-"}</h3>
+      <div class="meta">
+        <span class="pill">Tip: ${a.type ?? "-"}</span>
+        <span class="pill">Durum: ${a.status ?? "-"}</span>
+      </div>
+      <div class="meta">SeriNo: ${a.serialNo ?? "-"}</div>
+    `;
+    host.appendChild(div);
+  });
+}
+
+document.getElementById("addAssetBtn").onclick = async ()=>{
+  clearErr();
+  const payload={
+    assetTag:(document.getElementById("a_tag").value||"").trim(),
+    name:(document.getElementById("a_name").value||"").trim(),
+    type:(document.getElementById("a_type").value||"").trim(),
+    brand:(document.getElementById("a_brand").value||"").trim()||null,
+    model:(document.getElementById("a_model").value||"").trim()||null,
+    serialNo:(document.getElementById("a_serial").value||"").trim(),
+    status:"InStock",
+    location:(document.getElementById("a_loc").value||"").trim()||null
+  };
+  if(!payload.assetTag || !payload.name || !payload.type || !payload.serialNo){
+    showOut("assetOut","AssetTag, Ad, Tip, SeriNo zorunlu."); return;
+  }
+  const res=await fetch("/api/assets",{method:"POST",headers:H({"Content-Type":"application/json"}),body:JSON.stringify(payload)});
+  const text=await readText(res);
+  if(!res.ok){ showOut("assetOut",`HATA ${res.status}\n${text}`); return; }
+  showOut("assetOut","Cihaz kaydedildi.");
+  await loadDashboard(); await loadAssets();
+};
+
+/* =======================
+   ASSIGNMENTS
+======================= */
+async function loadAssignments(){
+  const host=document.getElementById("assignList");
+  host.innerHTML="Yükleniyor...";
+  const res=await fetch("/api/assignments",{headers:H()});
+  const text=await readText(res);
+  if(!res.ok){ host.innerHTML=""; showErr(`ASSIGNMENTS ${res.status}\n${text}`); return; }
+  const data=JSON.parse(text)||[];
+  host.innerHTML="";
+  if(!data.length){ host.innerHTML="<div class='meta'>Henüz zimmet yok.</div>"; return; }
+  data.forEach(z=>{
+    const div=document.createElement("div");
+    div.className="row";
+    div.innerHTML=`
+      <h3>#${z.id} — AssetId: ${z.assetId}</h3>
+      <div class="meta">
+        <span class="pill">To: ${z.assignedToUpn ?? "-"}</span>
+        <span class="pill">By: ${z.assignedByUpn ?? "-"}</span>
+        <span class="pill">Durum: ${z.returnedAt ? "İade" : "Aktif"}</span>
+      </div>
+    `;
+    host.appendChild(div);
+  });
+}
+
+document.getElementById("assignBtn").onclick = async ()=>{
+  clearErr();
+  const assetId=parseInt(document.getElementById("z_assetId").value||"0",10);
+  const assignedToUpn=(document.getElementById("z_to").value||"").trim();
+  const note=(document.getElementById("z_note").value||"").trim()||null;
+  if(!assetId){ showOut("assignOut","AssetId boş."); return; }
+  if(!assignedToUpn){ showOut("assignOut","AssignedToUpn boş."); return; }
+  const res=await fetch("/api/assignments/assign",{method:"POST",headers:H({"Content-Type":"application/json"}),body:JSON.stringify({assetId,assignedToUpn,note})});
+  const text=await readText(res);
+  if(!res.ok){ showOut("assignOut",`HATA ${res.status}\n${text}`); return; }
+  showOut("assignOut","Zimmet oluşturuldu.");
+  await loadDashboard(); await loadAssets(); await loadAssignments();
+};
+
+document.getElementById("returnBtn").onclick = async ()=>{
+  clearErr();
+  const assignmentId=parseInt(document.getElementById("r_assignId").value||"0",10);
+  const note=(document.getElementById("r_note").value||"").trim()||null;
+  if(!assignmentId){ showOut("assignOut","AssignmentId boş."); return; }
+  const res=await fetch("/api/assignments/return",{method:"POST",headers:H({"Content-Type":"application/json"}),body:JSON.stringify({assignmentId,note})});
+  const text=await readText(res);
+  if(!res.ok){ showOut("assignOut",`HATA ${res.status}\n${text}`); return; }
+  showOut("assignOut","İade alındı.");
+  await loadDashboard(); await loadAssets(); await loadAssignments();
+};
+
+/* =======================
+   TICKET DETAIL & MESSAGES
+======================= */
+async function loadTicketDetail(id){
+  const host = document.getElementById("ticketDetail");
+  host.innerHTML = "Yükleniyor...";
+  try{
+    const res = await fetch(`/api/tickets/${id}`, { headers: H() });
+    if(!res.ok){ host.innerHTML = ""; showErr(`DETAIL ${res.status}\n` + await readText(res)); return; }
+    const t = await readJson(res) || {};
+    host.innerHTML = `
+      <div class="meta"><strong>ID:</strong> ${t.id}</div>
+      <div class="meta"><strong>TicketNo:</strong> ${t.ticketNo ?? "-"}</div>
+      <div class="meta"><strong>Konu:</strong> ${t.subject ?? "-"}</div>
+      <div class="meta"><strong>Kategori:</strong> ${t.category ?? "-"}</div>
+      <div class="meta"><strong>Öncelik:</strong> ${t.priority ?? "-"}</div>
+      <div class="meta"><strong>Durum:</strong> ${t.status ?? "-"}</div>
+      <div class="meta"><strong>Oluşturan:</strong> ${t.createdByUpn ?? "-"}</div>
+      <div class="meta"><strong>Atanan:</strong> ${t.assignedToUpn ?? "-"}</div>
+      <div class="meta"><strong>Lokasyon:</strong> ${t.location ?? "-"}</div>
+      <div class="meta"><strong>SeriNo:</strong> ${t.relatedSerialNo ?? "-"}</div>
+      <div class="meta"><strong>Oluşturulma:</strong> ${t.createdAt ? new Date(t.createdAt).toLocaleString() : "-"}</div>
+    `;
+  }catch(e){ host.innerHTML = ""; showErr("Detay yükleme hata: " + e.message); }
+}
+
+async function loadTicketMessages(id){
+  const host = document.getElementById("ticketMessages");
+  host.innerHTML = "Yükleniyor...";
+  try{
+    const res = await fetch(`/api/tickets/${id}/messages`, { headers: H() });
+    if(!res.ok){ host.innerHTML = ""; showErr(`MESSAGES ${res.status}\n` + await readText(res)); return; }
+    const msgs = await readJson(res) || [];
+    host.innerHTML = "";
+    if(!msgs.length){ host.innerHTML = "<div class='meta'>Henüz mesaj yok.</div>"; return; }
+    msgs.forEach(m=>{
+      const div = document.createElement("div");
+      div.className = "row";
+      div.innerHTML = `
+        <h3>${m.authorUpn ?? "-"} ${m.isInternal ? "(İç)" : ""}</h3>
+        <div class="meta">${new Date(m.createdAt).toLocaleString()}</div>
+        <div style="margin-top:8px; white-space:pre-wrap;">${m.body ?? ""}</div>
+      `;
+      host.appendChild(div);
+    });
+  }catch(e){ host.innerHTML = ""; showErr("Mesaj yükleme hata: " + e.message); }
+}
+
+document.getElementById("sendMessageBtn").onclick = async ()=>{
+  clearErr();
+  const ticketId = parseInt(document.getElementById("t_id").value || "0",10);
+  const body = (document.getElementById("newMessage").value||"").trim();
+  const isInternal = document.getElementById("isInternal").checked;
+  if(!ticketId){ showOut("ticketOut","TicketId boş."); return; }
+  if(!body){ showOut("ticketOut","Mesaj boş."); return; }
+
+  const res = await fetch(`/api/tickets/${ticketId}/messages`,{
+    method:"POST",
+    headers: H({ "Content-Type":"application/json" }),
+    body: JSON.stringify({ body, isInternal })
+  });
+
+  const text = await readText(res);
+  if(!res.ok){ showOut("ticketOut", `HATA ${res.status}\n${text}`); return; }
+  showOut("ticketOut","Mesaj gönderildi.");
+  document.getElementById("newMessage").value = "";
+  await loadTicketMessages(ticketId);
+};
+
+/* =======================
+   REFRESH
+======================= */
+document.getElementById("refreshBtn").onclick = async ()=>{
+  clearErr();
+  await loadDashboard();
+  await loadTickets();
+  await loadAssets();
+  await loadAssignments();
+};
+
+/* =======================
+   INIT
+======================= */
+(async ()=>{
+  clearErr();
+  await loadDashboard();
+  await loadTickets();
+  await loadAssets();
+  await loadAssignments();
+})();
+</script>
+
+</body>
+</html>

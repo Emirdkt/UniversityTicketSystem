@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Üniversite Ticket Sistemi - Giriş</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <link rel="stylesheet" href="/ui/assets/app.css" />
+  <style>
+    /* ✅ Centered login layout */
+    .shell {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .loginContainer {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .loginWrap{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+      max-width: 1200px;
+      width: 100%;
+    }
+    @media (max-width: 980px){
+      .loginWrap{ grid-template-columns: 1fr; }
+    }
+    .hero{
+      background: linear-gradient(135deg, rgba(31,94,255,.10), rgba(31,94,255,.03));
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:18px;
+      min-height: 260px;
+    }
+    .hero h1{ margin:0 0 10px; font-size:22px; }
+    .hero .muted{ margin:0 0 14px; }
+    .list{ margin:0; padding-left:18px; color:var(--muted); font-size:14px; line-height:1.6; }
+    .loginCard{
+      background: var(--card);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:24px;
+      box-shadow:0 10px 30px rgba(11,27,58,.10);
+    }
+    .row2{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; }
+    @media (max-width: 520px){ .row2{ grid-template-columns: 1fr; } }
+    
+    /* ✅ Password toggle */
+    .password-wrapper {
+      position: relative;
+    }
+    .password-toggle {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .password-toggle:hover {
+      color: var(--accent);
+    }
+    
+    .miniActions{
+      display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:10px;
+      flex-wrap:wrap;
+    }
+    .link{
+      color: var(--accent);
+      text-decoration:none;
+      font-weight:700;
+      font-size:13px;
+      cursor: pointer;
+    }
+    .link:hover{ text-decoration:underline; }
+    .link.disabled {
+      color: var(--muted);
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+    .hint{
+      font-size:13px;
+      color:var(--muted);
+      margin-top:10px;
+      line-height:1.5;
+    }
+    .form-group {
+      margin-bottom: 12px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logoBox" title="Üniversite Ticket Sistemi">
+          <div style="font-weight:900;color:var(--accent)">UTS</div>
+        </div>
+        <div>
+          <div class="title">Üniversite Ticket Sistemi</div>
+          <div class="subtitle">IT Yönetim & Destek Sistemi</div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:10px; align-items:center;">
+        <button class="theme-toggle" onclick="EU.toggleTheme()" title="Tema Değiştir">
+          <span id="themeIcon"></span>
+        </button>
+        <a class="btn" href="/swagger" title="API Dokümantasyon">Swagger</a>
+      </div>
+    </header>
+
+    <div class="loginContainer">
+      <div class="loginWrap">
+      <section class="hero">
+        <h1>Destek Talebi ve Envanter Yönetimi</h1>
+        <p class="muted">Tek noktadan Ticket, Envanter ve Zimmet süreçleri.</p>
+        <ul class="list">
+          <li><strong>Admin:</strong> Tüm sistem yönetimi, kullanıcı/rol yönetimi, raporlar</li>
+          <li><strong>IT:</strong> Ticket havuzu, envanter, zimmet yönetimi, raporlar</li>
+          <li><strong>Personel & Akademisyen:</strong> Talep oluşturma ve takip</li>
+        </ul>
+
+        <div class="hint">
+          <strong>Demo Mod:</strong> Kullanıcı adı ve rol seçerek giriş yapabilirsiniz. 
+          Üretim ortamında Active Directory entegrasyonu devreye girecektir.
+        </div>
+      </section>
+
+        <section class="loginCard">
+          <h1 style="margin:0 0 8px">Giriş Yap</h1>
+          <p class="muted" style="margin:0 0 16px">Kullanıcı adı ve rol seçerek panele geçin.</p>
+
+          <form id="loginForm" style="display:grid;gap:12px">
+            <div class="form-group">
+              <label for="username">Kullanıcı Adı</label>
+              <input id="username" class="inp" placeholder="örn: admin@university.edu" autocomplete="username" />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Şifre</label>
+              <div class="password-wrapper">
+                <input id="password" class="inp" type="password" placeholder="Şifre (demo: boş bırakılabilir)" autocomplete="current-password" style="padding-right: 40px" />
+                <button type="button" class="password-toggle" id="togglePassword" title="Şifreyi göster/gizle">
+                  <span id="eyeIcon"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="role">Rol</label>
+              <select id="role" class="inp">
+                <option value="Admin">Admin</option>
+                <option value="IT">IT Personeli</option>
+                <option value="Personel">Personel</option>
+                <option value="Akademisyen">Akademisyen</option>
+              </select>
+            </div>
+
+            <button class="btn" id="loginBtn" type="submit">Giriş Yap</button>
+
+            <div class="miniActions">
+              <a class="link disabled" href="#" id="forgotPassword" title="Yakında">Şifremi Unuttum</a>
+              <a class="link" href="#" id="clearBtn">Oturumu sıfırla</a>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </div>
+
+<script src="/ui/assets/icons.js"></script>
+<script src="/ui/assets/app.js"></script>
+<script>
+(function(){
+  // ✅ Initialize theme icon and password eye icon
+  document.addEventListener('DOMContentLoaded', () => {
+    EU.initThemeIcon();
+    
+    // Initialize eye icon
+    if(window.UTS && window.UTS.icon) {
+      document.getElementById('eyeIcon').innerHTML = window.UTS.icon('eye-off');
+    }
+  });
+
+  const userEl = document.getElementById("username");
+  const passEl = document.getElementById("password");
+  const roleEl = document.getElementById("role");
+  const toggleBtn = document.getElementById("togglePassword");
+  const eyeIcon = document.getElementById("eyeIcon");
+
+  // Daha önce giriş yaptıysa formu doldur
+  const prevUser = localStorage.getItem(EU.KEYS.USER);
+  const prevRole = localStorage.getItem(EU.KEYS.ROLE);
+  if(prevUser) userEl.value = prevUser;
+  if(prevRole) roleEl.value = prevRole;
+
+  // ✅ Password visibility toggle
+  let passwordVisible = false;
+  toggleBtn.addEventListener("click", () => {
+    passwordVisible = !passwordVisible;
+    passEl.type = passwordVisible ? "text" : "password";
+    
+    if(window.UTS && window.UTS.icon) {
+      eyeIcon.innerHTML = passwordVisible ? window.UTS.icon('eye') : window.UTS.icon('eye-off');
+    }
+  });
+
+  // ✅ Login handler (form submit)
+  document.getElementById("loginForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    
+    const user = (userEl.value || "").trim();
+    const role = roleEl.value;
+
+    if(!user){
+      EU.toast("Kullanıcı adı zorunlu", "warn");
+      return;
+    }
+
+    // ✅ Use standardized keys (uts_user, uts_role)
+    localStorage.setItem(EU.KEYS.USER, user);
+    localStorage.setItem(EU.KEYS.ROLE, role);
+
+    EU.toast("Giriş başarılı", "ok");
+
+    // Redirect based on role
+    setTimeout(() => {
+      const homePage = EU.getHomePage(role);
+      window.location.href = homePage;
+    }, 500);
+  });
+
+  // ✅ Clear session
+  document.getElementById("clearBtn").addEventListener("click", (e) => {
+    e.preventDefault();
+    localStorage.clear();
+    userEl.value = "";
+    passEl.value = "";
+    roleEl.value = "Admin";
+    EU.toast("Oturum sıfırlandı", "info");
+  });
+
+  // ✅ Forgot password (disabled for now)
+  document.getElementById("forgotPassword").addEventListener("click", (e) => {
+    e.preventDefault();
+    EU.toast("Bu özellik yakında eklenecek", "info");
+  });
+})();
+</script>
+</body>
+</html>

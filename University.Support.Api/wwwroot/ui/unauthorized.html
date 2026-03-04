@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yetkisiz Erişim | Üniversite Ticket Sistemi</title>
+  <link rel="stylesheet" href="/ui/assets/theme.css" />
+  <style>
+    .unauthorized {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      text-align: center;
+    }
+    .unauthorized .icon {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 20px;
+      color: #f56565;
+    }
+    .unauthorized h1 {
+      font-size: 32px;
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+    .unauthorized p {
+      font-size: 16px;
+      color: var(--muted);
+      margin: 0 0 30px;
+      max-width: 500px;
+    }
+    .unauthorized .btn {
+      padding: 12px 24px;
+      font-size: 16px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .unauthorized .btn:hover {
+      opacity: 0.9;
+    }
+    .unauthorized .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--line);
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="unauthorized">
+    <div class="icon" id="warningIcon"></div>
+    <h1>Yetkisiz Erişim</h1>
+    <p>Bu sayfaya erişim yetkiniz bulunmamaktadır. Lütfen kendi rolünüze uygun sayfaya gidin veya giriş sayfasına dönün.</p>
+    <div>
+      <a href="#" class="btn" id="homeBtn">Panelime Dön</a>
+      <a href="/ui/index.html" class="btn btn-secondary" onclick="localStorage.clear()">Çıkış Yap</a>
+    </div>
+  </div>
+
+<script src="/ui/assets/icons.js"></script>
+<script src="/ui/assets/app.js"></script>
+<script>
+(function(){
+  // Render warning icon
+  const iconEl = document.getElementById('warningIcon');
+  if(iconEl && window.UTS && window.UTS.icon) {
+    iconEl.innerHTML = window.UTS.icon('warning', 80);
+  }
+
+  // ✅ Redirect to home based on role
+  document.getElementById('homeBtn').addEventListener('click', (e) => {
+    e.preventDefault();
+    const role = EU.getRole();
+    
+    if(!role) {
+      // No role, go to login
+      window.location.href = '/ui/index.html';
+      return;
+    }
+
+    // Get home page for current role
+    const homePage = EU.getHomePage(role);
+    window.location.href = homePage;
+  });
+})();
+</script>
+</body>
+</html>

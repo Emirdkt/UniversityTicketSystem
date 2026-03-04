@@ -1,0 +1,6245 @@
+{
+  "Version": 1,
+  "Hash": "dUFYkjWDhbUjuApF6PEz7DEJt0GXTG5WJdqdXFPxrkQ=",
+  "Source": "University.Support.Api",
+  "BasePath": "_content/University.Support.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "University.Support.Api\\wwwroot",
+      "Source": "University.Support.Api",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\66jydqicu8-a6cqqrfenz.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/app#[.{fingerprint=a6cqqrfenz}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "8kddf9i4sj",
+      "Integrity": "GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\7836lqyktw-41kmu8s3oh.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/theme#[.{fingerprint=41kmu8s3oh}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\theme.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "s6pumf87ji",
+      "Integrity": "/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\theme.css"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\dasknhp6d0-twicp43owc.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assignments#[.{fingerprint=twicp43owc}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assignments.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hc6swhug9r",
+      "Integrity": "IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assignments.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\e8x7bd83m7-oawey1o7qc.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/icons#[.{fingerprint=oawey1o7qc}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\icons.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hz43q20vmy",
+      "Integrity": "A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\icons.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ectlrqt6tv-t20v1648kp.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/academic#[.{fingerprint=t20v1648kp}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\academic.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tgvj2fg49c",
+      "Integrity": "DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\academic.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\evlx0lyam8-w0zls0jv1h.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/app#[.{fingerprint=w0zls0jv1h}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ogr5bsynjt",
+      "Integrity": "SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.css"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\f7qu548v96-ir5sihwr58.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/admin#[.{fingerprint=ir5sihwr58}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\admin.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hthih6iq3k",
+      "Integrity": "S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\admin.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\g2v5l1lx70-suea5m6h21.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/akademisyen#[.{fingerprint=suea5m6h21}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\akademisyen.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "qgt8rfinnx",
+      "Integrity": "Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\akademisyen.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\n1er1qqxmp-cie3exxn1e.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/index#[.{fingerprint=cie3exxn1e}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "o7i01t63lq",
+      "Integrity": "NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\posxrmg3u1-bv62oix99v.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/shared-templates#[.{fingerprint=bv62oix99v}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\shared-templates.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "zcunadglbm",
+      "Integrity": "jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\shared-templates.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\r6jqatypc1-t2p2h71nd4.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/it#[.{fingerprint=t2p2h71nd4}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\it.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ah3ltjf575",
+      "Integrity": "3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\it.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wab8yzzcu5-t1d2kfj7bp.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/staff#[.{fingerprint=t1d2kfj7bp}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\staff.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ecddw1o6x1",
+      "Integrity": "MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\staff.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wju104ovib-gwk0qtlrl7.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/store#[.{fingerprint=gwk0qtlrl7}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\store.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "gr96jjicc0",
+      "Integrity": "7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\store.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wq9je9t9gi-agwt5b62bh.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/breadcrumb#[.{fingerprint=agwt5b62bh}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\breadcrumb.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "p7fjg2kejq",
+      "Integrity": "OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\breadcrumb.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xetj5qsdjx-tds6kaouis.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/unauthorized#[.{fingerprint=tds6kaouis}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\unauthorized.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ooeu338pdv",
+      "Integrity": "KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\unauthorized.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xussnvdnq7-zkwl9g1vyq.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/inventory#[.{fingerprint=zkwl9g1vyq}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\inventory.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "7wqoebewaj",
+      "Integrity": "J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\inventory.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\yb39xyvtg6-eq8e7p4c4j.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/personel#[.{fingerprint=eq8e7p4c4j}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\personel.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "g1q07wo2w8",
+      "Integrity": "LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\personel.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ycrr57h94a-3xy3ldwh3q.gz",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/login#[.{fingerprint=3xy3ldwh3q}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\login.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "0hqwcb0is8",
+      "Integrity": "/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\login.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\academic.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/academic#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "t20v1648kp",
+      "Integrity": "2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\academic.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\admin.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/admin#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ir5sihwr58",
+      "Integrity": "LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\admin.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\akademisyen.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/akademisyen#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "suea5m6h21",
+      "Integrity": "TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\akademisyen.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.css",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/app#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w0zls0jv1h",
+      "Integrity": "kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\app.css"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.js",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "a6cqqrfenz",
+      "Integrity": "Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\app.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\breadcrumb.js",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/breadcrumb#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "agwt5b62bh",
+      "Integrity": "dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\breadcrumb.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\eu-logo.png",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/eu-logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3bwhmxmjg1",
+      "Integrity": "z9d94yK5USEqpXDEJONWJrwc87vrx8jzflFhreTi/Q4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\eu-logo.png"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\icons.js",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/icons#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "oawey1o7qc",
+      "Integrity": "AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\icons.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\shared-templates.js",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/shared-templates#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bv62oix99v",
+      "Integrity": "uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\shared-templates.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\store.js",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/store#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwk0qtlrl7",
+      "Integrity": "0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\store.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\theme.css",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assets/theme#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "41kmu8s3oh",
+      "Integrity": "6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assets\\theme.css"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assignments.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/assignments#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "twicp43owc",
+      "Integrity": "Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\assignments.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\index.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cie3exxn1e",
+      "Integrity": "zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\inventory.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/inventory#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zkwl9g1vyq",
+      "Integrity": "za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\inventory.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\it.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/it#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "t2p2h71nd4",
+      "Integrity": "ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\it.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\login.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/login#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3xy3ldwh3q",
+      "Integrity": "h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\login.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\personel.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/personel#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "eq8e7p4c4j",
+      "Integrity": "ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\personel.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\staff.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/staff#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "t1d2kfj7bp",
+      "Integrity": "kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\staff.html"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\unauthorized.html",
+      "SourceId": "University.Support.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\",
+      "BasePath": "_content/University.Support.Api",
+      "RelativePath": "ui/unauthorized#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "tds6kaouis",
+      "Integrity": "zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ui\\unauthorized.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "ui/academic.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ectlrqt6tv-t20v1648kp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000344234079"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2904"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w="
+        }
+      ]
+    },
+    {
+      "Route": "ui/academic.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\academic.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9924"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w="
+        }
+      ]
+    },
+    {
+      "Route": "ui/academic.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ectlrqt6tv-t20v1648kp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2904"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc="
+        }
+      ]
+    },
+    {
+      "Route": "ui/academic.t20v1648kp.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ectlrqt6tv-t20v1648kp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000344234079"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2904"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t20v1648kp"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/academic.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w="
+        }
+      ]
+    },
+    {
+      "Route": "ui/academic.t20v1648kp.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\academic.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9924"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t20v1648kp"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/academic.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2zRKulX1P//RURl7UDWljeW5FDNge+d4vnWULZMBK/w="
+        }
+      ]
+    },
+    {
+      "Route": "ui/academic.t20v1648kp.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ectlrqt6tv-t20v1648kp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2904"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t20v1648kp"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/academic.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DQRET9bRsBxF+kZkA8RHtmT16KkF+EX7/xss8wldGHc="
+        }
+      ]
+    },
+    {
+      "Route": "ui/admin.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\f7qu548v96-ir5sihwr58.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000393545848"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2540"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:07:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/admin.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\admin.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10926"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:07:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/admin.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\f7qu548v96-ir5sihwr58.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2540"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:07:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/admin.ir5sihwr58.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\f7qu548v96-ir5sihwr58.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000393545848"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2540"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:07:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ir5sihwr58"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/admin.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/admin.ir5sihwr58.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\admin.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10926"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:07:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ir5sihwr58"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/admin.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LgK+2MdW014Y0vV0rbMK9c2vFaXT1lXkMTdpOsodYD8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/admin.ir5sihwr58.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\f7qu548v96-ir5sihwr58.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2540"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:07:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ir5sihwr58"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/admin.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-S6wKzDXCl9/eW7Tw+eVhJNkUhPEPmnxf7obOjbV0udI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/akademisyen.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\g2v5l1lx70-suea5m6h21.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000526870390"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1897"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:11:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/akademisyen.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\akademisyen.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5984"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:11:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/akademisyen.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\g2v5l1lx70-suea5m6h21.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1897"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:11:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/akademisyen.suea5m6h21.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\g2v5l1lx70-suea5m6h21.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000526870390"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1897"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:11:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "suea5m6h21"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/akademisyen.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/akademisyen.suea5m6h21.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\akademisyen.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5984"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:11:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "suea5m6h21"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/akademisyen.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TLkrzEEr/FyihfCD4v6BhWFGk8ZClmcTLrXftjTUPtU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/akademisyen.suea5m6h21.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\g2v5l1lx70-suea5m6h21.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1897"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:11:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "suea5m6h21"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/akademisyen.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Kr6rHhKlH2ZLVQR/UqrblXhdGvPXm8r/40F3A/9QReE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.a6cqqrfenz.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\66jydqicu8-a6cqqrfenz.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000208855472"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4787"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:52:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a6cqqrfenz"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.a6cqqrfenz.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16767"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:52:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a6cqqrfenz"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.a6cqqrfenz.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\66jydqicu8-a6cqqrfenz.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4787"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:52:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a6cqqrfenz"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/app.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\evlx0lyam8-w0zls0jv1h.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001109877913"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "900"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:20:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3171"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:20:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.css.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\evlx0lyam8-w0zls0jv1h.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "900"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:20:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\66jydqicu8-a6cqqrfenz.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000208855472"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4787"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:52:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16767"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:52:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Itb4WSNVUVlHuMdRzgnHjiYcAl+aWK1C4kiN+ZDIOsU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\66jydqicu8-a6cqqrfenz.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4787"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:52:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GCdWcw13wRLZzIYN/7xFmLC8/1ckXtwE7zhphJXrIBM="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.w0zls0jv1h.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\evlx0lyam8-w0zls0jv1h.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001109877913"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "900"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:20:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w0zls0jv1h"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/app.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.w0zls0jv1h.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3171"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:20:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w0zls0jv1h"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/app.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kDDq/sSeJUEbJpVIFFst6ECvZS/2J67yJIiJylfuAgA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/app.w0zls0jv1h.css.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\evlx0lyam8-w0zls0jv1h.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "900"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:20:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w0zls0jv1h"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/app.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SNVGQnii1INe+D7Rc9O/Ou2rl65aG/LtiZV4LNfv5xU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/breadcrumb.agwt5b62bh.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wq9je9t9gi-agwt5b62bh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001237623762"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "807"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 19:27:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "agwt5b62bh"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/breadcrumb.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/breadcrumb.agwt5b62bh.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\breadcrumb.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2530"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 19:27:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "agwt5b62bh"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/breadcrumb.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/breadcrumb.agwt5b62bh.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wq9je9t9gi-agwt5b62bh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "807"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 19:27:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "agwt5b62bh"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/breadcrumb.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/breadcrumb.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wq9je9t9gi-agwt5b62bh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001237623762"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "807"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 19:27:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/breadcrumb.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\breadcrumb.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2530"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 19:27:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dqWfX7j152WpAZobv2wSrt4WMPP8A3mPnr50kB4ohRU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/breadcrumb.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wq9je9t9gi-agwt5b62bh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "807"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 19:27:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OxSjoWpLpryagd6dEBlbOAOKM+UfvkEsE6qKspR+xBM="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/eu-logo.3bwhmxmjg1.png",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\eu-logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31618"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"z9d94yK5USEqpXDEJONWJrwc87vrx8jzflFhreTi/Q4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Dec 2025 13:50:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3bwhmxmjg1"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/eu-logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-z9d94yK5USEqpXDEJONWJrwc87vrx8jzflFhreTi/Q4="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/eu-logo.png",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\eu-logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31618"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"z9d94yK5USEqpXDEJONWJrwc87vrx8jzflFhreTi/Q4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Dec 2025 13:50:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-z9d94yK5USEqpXDEJONWJrwc87vrx8jzflFhreTi/Q4="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/icons.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\e8x7bd83m7-oawey1o7qc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000479616307"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2084"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:53:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/icons.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\icons.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8942"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:53:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/icons.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\e8x7bd83m7-oawey1o7qc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2084"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:53:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/icons.oawey1o7qc.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\e8x7bd83m7-oawey1o7qc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000479616307"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2084"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:53:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oawey1o7qc"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/icons.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/icons.oawey1o7qc.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\icons.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8942"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:53:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oawey1o7qc"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/icons.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AOEjf+zctoZBJ0l3tyI/Aaoys+VIyYA1SJNMkzOpwW8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/icons.oawey1o7qc.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\e8x7bd83m7-oawey1o7qc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2084"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:53:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oawey1o7qc"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/icons.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-A2IGtED1vs2X6IHqHoOotFYAiLkYs2uSXY2b58209CM="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/shared-templates.bv62oix99v.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\posxrmg3u1-bv62oix99v.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000311235605"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3212"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bv62oix99v"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/shared-templates.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/shared-templates.bv62oix99v.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\shared-templates.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12097"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bv62oix99v"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/shared-templates.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/shared-templates.bv62oix99v.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\posxrmg3u1-bv62oix99v.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bv62oix99v"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/shared-templates.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/shared-templates.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\posxrmg3u1-bv62oix99v.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000311235605"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3212"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/shared-templates.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\shared-templates.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12097"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uYAxFTbkrq+/XPT4jRoralPtye95EaGo8sa9Lo4U3TE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/shared-templates.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\posxrmg3u1-bv62oix99v.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jSj1lUfdMDfoFrm/JwOAnhMhrnaw7VgP1rZGEhmgVvo="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/store.gwk0qtlrl7.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wju104ovib-gwk0qtlrl7.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000557413601"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1793"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwk0qtlrl7"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/store.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/store.gwk0qtlrl7.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\store.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7415"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwk0qtlrl7"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/store.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/store.gwk0qtlrl7.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wju104ovib-gwk0qtlrl7.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1793"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwk0qtlrl7"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/store.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/store.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wju104ovib-gwk0qtlrl7.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000557413601"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1793"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/store.js",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\store.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7415"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0GdNXxWOSKZN4Dyq1ScLi/4rXbPIdQdYdhnz+3tyDRs="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/store.js.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wju104ovib-gwk0qtlrl7.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1793"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7LXrVzsoUCJm1H3AhQtO3/fZ4S2sgN8anbCG460B/6M="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/theme.41kmu8s3oh.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\7836lqyktw-41kmu8s3oh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000467289720"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2139"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 21:02:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "41kmu8s3oh"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/theme.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/theme.41kmu8s3oh.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\theme.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8351"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 21:02:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "41kmu8s3oh"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/theme.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/theme.41kmu8s3oh.css.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\7836lqyktw-41kmu8s3oh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2139"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 21:02:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "41kmu8s3oh"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assets/theme.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/theme.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\7836lqyktw-41kmu8s3oh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000467289720"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2139"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 21:02:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/theme.css",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assets\\theme.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8351"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 21:02:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6IxCFfUKgbBc7dnIf4kWhbZt/caCzQS/C1OWeWo3TGQ="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assets/theme.css.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\7836lqyktw-41kmu8s3oh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2139"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 21:02:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/HLfYblVc/C3aZmycPSTf2DZIhvsAk1COfiOJZgyBZ4="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assignments.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\dasknhp6d0-twicp43owc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000229357798"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4359"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assignments.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assignments.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17768"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assignments.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\dasknhp6d0-twicp43owc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4359"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assignments.twicp43owc.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\dasknhp6d0-twicp43owc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000229357798"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4359"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "twicp43owc"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assignments.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assignments.twicp43owc.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\assignments.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17768"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "twicp43owc"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assignments.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Q5w44IEosOOIblMstM7AsUC+65hRy5CVrbrLk8f6RlA="
+        }
+      ]
+    },
+    {
+      "Route": "ui/assignments.twicp43owc.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\dasknhp6d0-twicp43owc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4359"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "twicp43owc"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/assignments.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IfM5MTKc5FQjJcCzbYtLngM8ltjSjVgMKdy42LzROmQ="
+        }
+      ]
+    },
+    {
+      "Route": "ui/index.cie3exxn1e.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\n1er1qqxmp-cie3exxn1e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000345065562"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2897"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:30:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cie3exxn1e"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY="
+        }
+      ]
+    },
+    {
+      "Route": "ui/index.cie3exxn1e.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8839"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:30:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cie3exxn1e"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY="
+        }
+      ]
+    },
+    {
+      "Route": "ui/index.cie3exxn1e.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\n1er1qqxmp-cie3exxn1e.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2897"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:30:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cie3exxn1e"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/index.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\n1er1qqxmp-cie3exxn1e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000345065562"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2897"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:30:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY="
+        }
+      ]
+    },
+    {
+      "Route": "ui/index.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8839"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:30:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zNE1QyrtgrPjGvNLFYnuqVNgDpn2jZAoA6HuECXsnhY="
+        }
+      ]
+    },
+    {
+      "Route": "ui/index.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\n1er1qqxmp-cie3exxn1e.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2897"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:30:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-NLHgAB25695YYwokCCsHD4hTBH/+Jo8vuSBwOe7+WdE="
+        }
+      ]
+    },
+    {
+      "Route": "ui/inventory.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xussnvdnq7-zkwl9g1vyq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000244738130"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4085"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 18:56:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/inventory.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\inventory.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15728"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 18:56:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/inventory.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xussnvdnq7-zkwl9g1vyq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4085"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 18:56:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps="
+        }
+      ]
+    },
+    {
+      "Route": "ui/inventory.zkwl9g1vyq.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xussnvdnq7-zkwl9g1vyq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000244738130"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4085"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 18:56:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zkwl9g1vyq"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/inventory.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/inventory.zkwl9g1vyq.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\inventory.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15728"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 18:56:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zkwl9g1vyq"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/inventory.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-za7cOq/X60miG1/dK77O9xJfQhnjbNOA8YnPgEWOQNU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/inventory.zkwl9g1vyq.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xussnvdnq7-zkwl9g1vyq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4085"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 18:56:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zkwl9g1vyq"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/inventory.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-J1geyCEaleQJVVluaE496h+onGx8TIYZoxZrydHa5ps="
+        }
+      ]
+    },
+    {
+      "Route": "ui/it.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\r6jqatypc1-t2p2h71nd4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000190150219"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5258"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/it.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\it.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24854"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/it.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\r6jqatypc1-t2p2h71nd4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5258"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0="
+        }
+      ]
+    },
+    {
+      "Route": "ui/it.t2p2h71nd4.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\r6jqatypc1-t2p2h71nd4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000190150219"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5258"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t2p2h71nd4"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/it.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/it.t2p2h71nd4.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\it.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24854"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t2p2h71nd4"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/it.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ixecLUpJYKPcQFmJCyk10ph7yo9HMoLN17zaRH+NYWI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/it.t2p2h71nd4.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\r6jqatypc1-t2p2h71nd4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5258"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t2p2h71nd4"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/it.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3p1kCNJ4WZVZ/S7T9BDVKiZt7LlMoENLu5dS12is/F0="
+        }
+      ]
+    },
+    {
+      "Route": "ui/login.3xy3ldwh3q.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ycrr57h94a-3xy3ldwh3q.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000589275192"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1696"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:10:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3xy3ldwh3q"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g="
+        }
+      ]
+    },
+    {
+      "Route": "ui/login.3xy3ldwh3q.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4713"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:10:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3xy3ldwh3q"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g="
+        }
+      ]
+    },
+    {
+      "Route": "ui/login.3xy3ldwh3q.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ycrr57h94a-3xy3ldwh3q.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1696"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:10:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3xy3ldwh3q"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/login.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/login.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ycrr57h94a-3xy3ldwh3q.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000589275192"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1696"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:10:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g="
+        }
+      ]
+    },
+    {
+      "Route": "ui/login.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4713"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:10:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-h5wWo8XePkk+Wb2L7IzJGkLJAJiK+ixdBQ2V6ke4y9g="
+        }
+      ]
+    },
+    {
+      "Route": "ui/login.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\ycrr57h94a-3xy3ldwh3q.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1696"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:10:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/JkjvDyv0hWtNqYqZbH0CBanVgD+WND1Ach2402p2w8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/personel.eq8e7p4c4j.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\yb39xyvtg6-eq8e7p4c4j.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000539665407"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1852"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:03:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "eq8e7p4c4j"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/personel.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/personel.eq8e7p4c4j.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\personel.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5889"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:03:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "eq8e7p4c4j"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/personel.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/personel.eq8e7p4c4j.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\yb39xyvtg6-eq8e7p4c4j.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1852"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:03:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "eq8e7p4c4j"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/personel.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms="
+        }
+      ]
+    },
+    {
+      "Route": "ui/personel.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\yb39xyvtg6-eq8e7p4c4j.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000539665407"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1852"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:03:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/personel.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\personel.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5889"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:03:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ts5+Ukt97OUNcNviDgqfyV2TQGKFDU2hMWatxBHHxGU="
+        }
+      ]
+    },
+    {
+      "Route": "ui/personel.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\yb39xyvtg6-eq8e7p4c4j.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1852"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 15 Jan 2026 20:03:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LJXhDUu0XWas0TMkuNU+gjPiToRemKeqYgHYY9Ak0ms="
+        }
+      ]
+    },
+    {
+      "Route": "ui/staff.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wab8yzzcu5-t1d2kfj7bp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000166833500"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5993"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:56:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/staff.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\staff.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28768"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:56:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/staff.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wab8yzzcu5-t1d2kfj7bp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5993"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:56:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/staff.t1d2kfj7bp.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wab8yzzcu5-t1d2kfj7bp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000166833500"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5993"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:56:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t1d2kfj7bp"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/staff.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/staff.t1d2kfj7bp.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\staff.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28768"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:56:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t1d2kfj7bp"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/staff.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kc6SvRvtUG1deqtDtDjIKJJ/7hBaU1S+7DfQoM9nQh8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/staff.t1d2kfj7bp.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\wab8yzzcu5-t1d2kfj7bp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5993"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Mar 2026 08:56:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t1d2kfj7bp"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/staff.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MrfTvz4EiVvh+vntX8XHqC+oYcxCv7P7Y+WKIp+ZDLI="
+        }
+      ]
+    },
+    {
+      "Route": "ui/unauthorized.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xetj5qsdjx-tds6kaouis.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000872600349"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1145"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:07:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/unauthorized.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\unauthorized.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2599"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:07:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/unauthorized.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xetj5qsdjx-tds6kaouis.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1145"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:07:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00="
+        }
+      ]
+    },
+    {
+      "Route": "ui/unauthorized.tds6kaouis.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xetj5qsdjx-tds6kaouis.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000872600349"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1145"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:07:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tds6kaouis"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/unauthorized.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/unauthorized.tds6kaouis.html",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\wwwroot\\ui\\unauthorized.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2599"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:07:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tds6kaouis"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/unauthorized.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zy45uyiJGWD+dXprF5P7SaJDmQjwV9sbwiuvz4G0en8="
+        }
+      ]
+    },
+    {
+      "Route": "ui/unauthorized.tds6kaouis.html.gz",
+      "AssetFile": "C:\\Users\\user\\Desktop\\UniversityTicketSystem\\University.Support.Api\\obj\\Debug\\net9.0\\compressed\\xetj5qsdjx-tds6kaouis.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1145"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 20:07:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tds6kaouis"
+        },
+        {
+          "Name": "label",
+          "Value": "ui/unauthorized.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KMs3rUdNwuGRl3ar/wtVNZhJUJYBLpcZD30d3EXFv00="
+        }
+      ]
+    }
+  ]
+}
